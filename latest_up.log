@@ -1,0 +1,820 @@
+[04Dec2026 22:47:01.912] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--username, Morplin, --version, 1.20.1, --gameDir, C:/Users/Admin/Desktop/Новая папка/ПАРОЛ/Games/ElyPrismLauncher/instances/UP2/minecraft, --assetsDir, C:/Users/Admin/Desktop/Новая папка/ПАРОЛ/Games/ElyPrismLauncher/assets, --assetIndex, 5, --uuid, 738468ec5be041e6ab83c3d790237780, --accessToken, ????????, --userType, msa, --versionType, release, --launchTarget, forgeclient, --fml.forgeVersion, 47.4.28, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --width, 854, --height, 480]
+[04Dec2026 22:47:01.916] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.15 by Microsoft; OS Windows 10 arch amd64 version 10.0
+[04Dec2026 22:47:06.413] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow
+[04Dec2026 22:47:06.489] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.6
+[04Dec2026 22:47:06.817] [main/INFO] [EARLYDISPLAY/]: Requested GL version 4.6 got version 4.6
+[04Dec2026 22:47:06.885] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/Admin/Desktop/Новая%20папка/ПАРОЛ/Games/ElyPrismLauncher/libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar%23142!/ Service=ModLauncher Env=CLIENT
+[04Dec2026 22:47:06.896] [pool-2-thread-1/INFO] [EARLYDISPLAY/]: GL info: Intel(R) UHD Graphics GL version 4.6.0 - Build 32.0.101.7088, Intel
+[04Dec2026 22:47:07.178] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\Admin\Desktop\Новая папка\ПАРОЛ\Games\ElyPrismLauncher\libraries\net\minecraftforge\fmlcore\1.20.1-47.4.28\fmlcore-1.20.1-47.4.28.jar is missing mods.toml file
+[04Dec2026 22:47:07.182] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\Admin\Desktop\Новая папка\ПАРОЛ\Games\ElyPrismLauncher\libraries\net\minecraftforge\javafmllanguage\1.20.1-47.4.28\javafmllanguage-1.20.1-47.4.28.jar is missing mods.toml file
+[04Dec2026 22:47:07.185] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\Admin\Desktop\Новая папка\ПАРОЛ\Games\ElyPrismLauncher\libraries\net\minecraftforge\lowcodelanguage\1.20.1-47.4.28\lowcodelanguage-1.20.1-47.4.28.jar is missing mods.toml file
+[04Dec2026 22:47:07.189] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\Admin\Desktop\Новая папка\ПАРОЛ\Games\ElyPrismLauncher\libraries\net\minecraftforge\mclanguage\1.20.1-47.4.28\mclanguage-1.20.1-47.4.28.jar is missing mods.toml file
+[04Dec2026 22:47:07.394] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 16 dependencies adding them to mods collection
+[04Dec2026 22:47:08.514] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[04Dec2026 22:47:08.534] [main/ERROR] [mixin/]: Mixin config yacl.mixins.json does not specify "minVersion" property
+[04Dec2026 22:47:08.578] [main/INFO] [mixin/]: Successfully loaded Mixin Connector [com.sonicether.soundphysics.MixinConnector]
+[04Dec2026 22:47:08.580] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclient' with arguments [--version, 1.20.1, --gameDir, C:\Users\Admin\Desktop\Новая папка\ПАРОЛ\Games\ElyPrismLauncher\instances\UP2\minecraft, --assetsDir, C:\Users\Admin\Desktop\Новая папка\ПАРОЛ\Games\ElyPrismLauncher\assets, --uuid, 738468ec5be041e6ab83c3d790237780, --username, Morplin, --assetIndex, 5, --accessToken, ????????, --userType, msa, --versionType, release, --width, 854, --height, 480]
+[04Dec2026 22:47:08.766] [main/INFO] [ModernFix/]: Loaded configuration file for ModernFix 5.28.0+mc1.20.1: 110 options available, 0 override(s) found
+[04Dec2026 22:47:08.767] [main/INFO] [ModernFix/]: Applying Nashorn fix
+[04Dec2026 22:47:08.780] [main/INFO] [ModernFix/]: Applied Forge config corruption patch
+[04Dec2026 22:47:08.784] [main/INFO] [ModernFix/]: Configuring Minecraft's max.bg.threads option with 9 threads
+[04Dec2026 22:47:08.869] [main/INFO] [BadOptimizations/]: Config version: 6
+[04Dec2026 22:47:08.870] [main/INFO] [BadOptimizations/]: BadOptimizations config dump:
+[04Dec2026 22:47:08.870] [main/INFO] [BadOptimizations/]: enable_toast_optimizations: true
+[04Dec2026 22:47:08.870] [main/INFO] [BadOptimizations/]: ignore_mod_incompatibilities: false
+[04Dec2026 22:47:08.870] [main/INFO] [BadOptimizations/]: lightmap_time_change_needed_for_update: 80
+[04Dec2026 22:47:08.870] [main/INFO] [BadOptimizations/]: enable_lightmap_caching: true
+[04Dec2026 22:47:08.870] [main/INFO] [BadOptimizations/]: enable_particle_manager_optimization: true
+[04Dec2026 22:47:08.870] [main/INFO] [BadOptimizations/]: enable_entity_renderer_caching: true
+[04Dec2026 22:47:08.870] [main/INFO] [BadOptimizations/]: log_config: true
+[04Dec2026 22:47:08.870] [main/INFO] [BadOptimizations/]: enable_remove_redundant_fov_calculations: true
+[04Dec2026 22:47:08.870] [main/INFO] [BadOptimizations/]: config_version: 6
+[04Dec2026 22:47:08.871] [main/INFO] [BadOptimizations/]: enable_sky_angle_caching_in_worldrenderer: true
+[04Dec2026 22:47:08.871] [main/INFO] [BadOptimizations/]: enable_block_entity_renderer_caching: true
+[04Dec2026 22:47:08.871] [main/INFO] [BadOptimizations/]: skycolor_time_change_needed_for_update: 3
+[04Dec2026 22:47:08.871] [main/INFO] [BadOptimizations/]: enable_entity_flag_caching: true
+[04Dec2026 22:47:08.871] [main/INFO] [BadOptimizations/]: ignore_mod_cache_hooks: false
+[04Dec2026 22:47:08.871] [main/INFO] [BadOptimizations/]: enable_debug_renderer_disable_if_not_needed: true
+[04Dec2026 22:47:08.871] [main/INFO] [BadOptimizations/]: enable_sky_color_caching: true
+[04Dec2026 22:47:08.871] [main/INFO] [BadOptimizations/]: enable_remove_tutorial_if_not_demo: true
+[04Dec2026 22:47:08.871] [main/INFO] [BadOptimizations/]: show_f3_text: true
+[04Dec2026 22:47:08.881] [main/INFO] [Embeddium/]: Loaded configuration file for Embeddium: 69 options available, 0 override(s) found
+[04Dec2026 22:47:08.882] [main/INFO] [Embeddium-GraphicsAdapterProbe/]: Searching for graphics cards...
+[04Dec2026 22:47:09.185] [main/INFO] [Embeddium-GraphicsAdapterProbe/]: Found graphics card: GraphicsAdapterInfo[vendor=UNKNOWN, name=Meta Virtual Monitor, version=DriverVersion=15.52.32.370]
+[04Dec2026 22:47:09.185] [main/INFO] [Embeddium-GraphicsAdapterProbe/]: Found graphics card: GraphicsAdapterInfo[vendor=INTEL, name=Intel(R) UHD Graphics, version=DriverVersion=32.0.101.7088]
+[04Dec2026 22:47:09.185] [main/INFO] [Embeddium-GraphicsAdapterProbe/]: Found graphics card: GraphicsAdapterInfo[vendor=NVIDIA, name=NVIDIA GeForce RTX 3050 Laptop GPU, version=DriverVersion=32.0.16.1088]
+[04Dec2026 22:47:09.190] [main/WARN] [Embeddium-Workarounds/]: Embeddium has applied one or more workarounds to prevent crashes or other issues on your system: [NVIDIA_THREADED_OPTIMIZATIONS]
+[04Dec2026 22:47:09.190] [main/WARN] [Embeddium-Workarounds/]: This is not necessarily an issue, but it may result in certain features or optimizations being disabled. You can sometimes fix these issues by upgrading your graphics driver.
+[04Dec2026 22:47:09.753] [main/WARN] [mixin/]: Error loading class: net/coderbot/iris/pipeline/newshader/ExtendedShader (java.lang.ClassNotFoundException: net.coderbot.iris.pipeline.newshader.ExtendedShader)
+[04Dec2026 22:47:09.754] [main/WARN] [mixin/]: Error loading class: net/coderbot/iris/pipeline/newshader/fallback/FallbackShader (java.lang.ClassNotFoundException: net.coderbot.iris.pipeline.newshader.fallback.FallbackShader)
+[04Dec2026 22:47:09.871] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$Internal (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$Internal)
+[04Dec2026 22:47:09.966] [main/WARN] [mixin/]: Redundant @Unique on injector method onGetMaxLocalRawBrightness(Lnet/minecraft/world/level/ServerLevelAccessor;Lnet/minecraft/core/BlockPos;)I in peaceful_nights-common.mixins.json:MonsterMixin. Injectors are implicitly unique
+[04Dec2026 22:47:09.966] [main/WARN] [mixin/]: Redundant @Unique on injector method onGetMaxLocalRawBrightness(Lnet/minecraft/world/level/ServerLevelAccessor;Lnet/minecraft/core/BlockPos;I)I in peaceful_nights-common.mixins.json:MonsterMixin. Injectors are implicitly unique
+[04Dec2026 22:47:09.966] [main/WARN] [mixin/]: Redundant @Unique on injector method onCheckMonsterSpawnRules(Lnet/minecraft/world/level/ServerLevelAccessor;Lnet/minecraft/core/BlockPos;Lnet/minecraft/util/RandomSource;Lcom/llamalad7/mixinextras/injector/wrapoperation/Operation;Lnet/minecraft/world/entity/EntityType;)Z in peaceful_nights-common.mixins.json:MonsterMixin. Injectors are implicitly unique
+[04Dec2026 22:47:09.982] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.4.1).
+[04Dec2026 22:47:11.428] [pool-4-thread-1/INFO] [net.minecraft.server.Bootstrap/]: ModernFix reached bootstrap stage (11.97 s after launch)
+[04Dec2026 22:47:11.515] [pool-4-thread-1/WARN] [mixin/]: @Final field delegatesByName:Ljava/util/Map; in modernfix-modernfix.mixins.json:perf.forge_registry_alloc.ForgeRegistryMixin should be final
+[04Dec2026 22:47:11.515] [pool-4-thread-1/WARN] [mixin/]: @Final field delegatesByValue:Ljava/util/Map; in modernfix-modernfix.mixins.json:perf.forge_registry_alloc.ForgeRegistryMixin should be final
+[04Dec2026 22:47:12.153] [pool-4-thread-1/INFO] [net.minecraft.server.Bootstrap/]: Vanilla bootstrap took 708 milliseconds
+[04Dec2026 22:47:12.434] [pool-4-thread-1/WARN] [mixin/]: Redundant @Unique on injector method onGetMaxLocalRawBrightness(Lnet/minecraft/world/level/ServerLevelAccessor;Lnet/minecraft/core/BlockPos;)I in peaceful_nights-common.mixins.json:MonsterMixin. Injectors are implicitly unique
+[04Dec2026 22:47:12.434] [pool-4-thread-1/WARN] [mixin/]: Redundant @Unique on injector method onGetMaxLocalRawBrightness(Lnet/minecraft/world/level/ServerLevelAccessor;Lnet/minecraft/core/BlockPos;I)I in peaceful_nights-common.mixins.json:MonsterMixin. Injectors are implicitly unique
+[04Dec2026 22:47:12.434] [pool-4-thread-1/WARN] [mixin/]: Redundant @Unique on injector method onCheckMonsterSpawnRules(Lnet/minecraft/world/level/ServerLevelAccessor;Lnet/minecraft/core/BlockPos;Lnet/minecraft/util/RandomSource;Lcom/llamalad7/mixinextras/injector/wrapoperation/Operation;Lnet/minecraft/world/entity/EntityType;)Z in peaceful_nights-common.mixins.json:MonsterMixin. Injectors are implicitly unique
+[04Dec2026 22:47:14.285] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Admin/Desktop/Новая%20папка/ПАРОЛ/Games/ElyPrismLauncher/libraries/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-srg.jar%23185!/assets/.mcassetsroot' uses unexpected schema
+[04Dec2026 22:47:14.285] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Admin/Desktop/Новая%20папка/ПАРОЛ/Games/ElyPrismLauncher/libraries/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-srg.jar%23185!/data/.mcassetsroot' uses unexpected schema
+[04Dec2026 22:47:14.301] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: authHost='https://account.ely.by/api/authserver', accountsHost='https://account.ely.by/api/mojang', sessionHost='https://account.ely.by/api/authlib-injector/sessionserver', servicesHost='https://account.ely.by/api/mojang/services', name='ELY'
+[04Dec2026 22:47:14.309] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Morplin
+[04Dec2026 22:47:14.387] [Render thread/INFO] [ModernFix/]: Bypassed Mojang DFU
+[04Dec2026 22:47:14.492] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.1 build 7
+[04Dec2026 22:47:14.555] [Render thread/WARN] [Embeddium-NvidiaWorkarounds/]: Applying workaround: Prevent the NVIDIA OpenGL driver from using broken optimizations (NVIDIA_THREADED_OPTIMIZATIONS)
+[04Dec2026 22:47:14.579] [Render thread/INFO] [Embeddium-PostlaunchChecks/]: OpenGL Vendor: Intel
+[04Dec2026 22:47:14.579] [Render thread/INFO] [Embeddium-PostlaunchChecks/]: OpenGL Renderer: Intel(R) UHD Graphics
+[04Dec2026 22:47:14.579] [Render thread/INFO] [Embeddium-PostlaunchChecks/]: OpenGL Version: 4.6.0 - Build 32.0.101.7088
+[04Dec2026 22:47:14.707] [Render thread/INFO] [BetterClouds/PreLaunch/]: [BetterClouds/PreLaunch] Initializing OpenGL compat
+[04Dec2026 22:47:14.786] [modloading-worker-0/INFO] [dynamiclights/]: [Dynamic Lights] Registering server started event ...
+[04Dec2026 22:47:14.806] [modloading-worker-0/INFO] [STDOUT/]: [dev.tr7zw.trender.gui.impl.client.LibGuiClient:onInitializeClient:37]: [TRender] Initializing Client...
+[04Dec2026 22:47:14.840] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.28, for MC 1.20.1 with MCP 20230612.114412
+[04Dec2026 22:47:14.840] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.28 Initialized
+[04Dec2026 22:47:14.855] [modloading-worker-0/INFO] [YetAnotherConfigLib/]: Deserializing YACLConfig from 'C:\Users\Admin\Desktop\Новая папка\ПАРОЛ\Games\ElyPrismLauncher\instances\UP2\minecraft\config\yacl.json5'
+[04Dec2026 22:47:14.856] [modloading-worker-0/INFO] [YetAnotherConfigLib/]: Deserializing Config from 'C:\Users\Admin\Desktop\Новая папка\ПАРОЛ\Games\ElyPrismLauncher\instances\UP2\minecraft\config\betterclouds-v1.json'
+[04Dec2026 22:47:15.084] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager...
+[04Dec2026 22:47:15.086] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager took 1.472 milliseconds
+[04Dec2026 22:47:15.556] [Render thread/INFO] [ModernFix/]: Replacing search trees with 'JEI' provider
+[04Dec2026 22:47:16.448] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: vanilla, mod_resources
+[04Dec2026 22:47:16.492] [Worker-ResourceReload-2/INFO] [dynamiclights/]: [Dynamic Lights] Loaded Dynamic Lights by Tschipcraft successfully!
+[04Dec2026 22:47:16.554] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [dynamiclights] Starting version check at https://api.modrinth.com/updates/7YjclEGc/forge_updates.json?forge=only
+[04Dec2026 22:47:16.654] [Worker-ResourceReload-5/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-15.0.06.hex, loading
+[04Dec2026 22:47:17.116] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [dynamiclights] Found status: UP_TO_DATE Current: 1.9+mod Target: null
+[04Dec2026 22:47:17.117] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [sound_physics_remastered] Starting version check at https://update.maxhenkel.de/forge/sound_physics_remastered
+[04Dec2026 22:47:17.314] [Worker-ResourceReload-10/INFO] [com.sk89q.worldedit.extension.platform.PlatformManager/]: Got request to register class com.sk89q.worldedit.forge.ForgePlatform with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@2704d983]
+[04Dec2026 22:47:17.320] [Worker-ResourceReload-10/INFO] [com.sk89q.worldedit.forge.ForgeWorldEdit/]: WorldEdit for Forge (version 7.2.15+6463-5ca4dff) is loaded
+[04Dec2026 22:47:17.332] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Reloading reverb parameters
+[04Dec2026 22:47:17.341] [Render thread/INFO] [BetterClouds/]: [BetterClouds] YACL: initializing compat
+[04Dec2026 22:47:17.344] [Render thread/INFO] [BetterClouds/]: [BetterClouds] DistantHorizons: not loaded
+[04Dec2026 22:47:17.345] [Render thread/INFO] [BetterClouds/]: [BetterClouds] Iris: not loaded
+[04Dec2026 22:47:17.348] [Render thread/INFO] [BetterClouds/]: [BetterClouds] SereneSeasons: not loaded
+[04Dec2026 22:47:17.351] [Render thread/INFO] [BetterClouds/]: [BetterClouds] FabricSeasons: not loaded
+[04Dec2026 22:47:17.353] [Render thread/INFO] [BetterClouds/]: [BetterClouds] EnhancedCelestials: not loaded
+[04Dec2026 22:47:17.374] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [sound_physics_remastered] Found status: AHEAD Current: 1.20.1-1.5.1 Target: null
+[04Dec2026 22:47:17.378] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[04Dec2026 22:47:17.382] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:antarctopelta_death
+[04Dec2026 22:47:17.383] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:antarctopelta_hurt
+[04Dec2026 22:47:17.383] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:antarctopelta_idle
+[04Dec2026 22:47:17.383] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:antarctopelta_step
+[04Dec2026 22:47:17.383] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistoricworld:arthropleura_death
+[04Dec2026 22:47:17.383] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistoricworld:arthropleura_hurt
+[04Dec2026 22:47:17.383] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistoricworld:arthropleura_idle
+[04Dec2026 22:47:17.383] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:austroraptor_attack
+[04Dec2026 22:47:17.383] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:austroraptor_death
+[04Dec2026 22:47:17.383] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:austroraptor_hiss
+[04Dec2026 22:47:17.383] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:austroraptor_hurt
+[04Dec2026 22:47:17.383] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:austroraptor_idle
+[04Dec2026 22:47:17.384] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:austroraptor_scream
+[04Dec2026 22:47:17.385] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:brachiosaurus_stomp
+[04Dec2026 22:47:17.385] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistoricworld:carnotaurus_bite
+[04Dec2026 22:47:17.385] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistoricworld:carnotaurus_death
+[04Dec2026 22:47:17.385] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistoricworld:carnotaurus_hurt
+[04Dec2026 22:47:17.385] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistoricworld:carnotaurus_idle
+[04Dec2026 22:47:17.385] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistoricworld:carnotaurus_roar
+[04Dec2026 22:47:17.385] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistoricworld:carnotaurus_step
+[04Dec2026 22:47:17.385] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:dire_wolf_death
+[04Dec2026 22:47:17.385] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:dire_wolf_growl
+[04Dec2026 22:47:17.385] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:dire_wolf_hurt
+[04Dec2026 22:47:17.385] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:dire_wolf_idle
+[04Dec2026 22:47:17.386] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:dire_wolf_step
+[04Dec2026 22:47:17.387] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:grug_chase
+[04Dec2026 22:47:17.387] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:grug_death
+[04Dec2026 22:47:17.387] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:grug_hurt
+[04Dec2026 22:47:17.387] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:grug_idle
+[04Dec2026 22:47:17.387] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: nirvana:item.use.bong
+[04Dec2026 22:47:17.387] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: nirvana:item.use.herbal_salve
+[04Dec2026 22:47:17.387] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: nirvana:item.use.smoking
+[04Dec2026 22:47:17.387] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:kentrosaurus_eat
+[04Dec2026 22:47:17.387] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:majungasaurus_bite
+[04Dec2026 22:47:17.388] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:megalania_jumpscare
+[04Dec2026 22:47:17.388] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: nirvana:music.disc.jam
+[04Dec2026 22:47:17.388] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:pachycephalosaurus_attack
+[04Dec2026 22:47:17.388] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: coolrain:rain_sounds_amethyst
+[04Dec2026 22:47:17.388] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: coolrain:rain_sounds_fabric
+[04Dec2026 22:47:17.388] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: coolrain:rain_sounds_fabric_muffled
+[04Dec2026 22:47:17.388] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: coolrain:rain_sounds_foliage
+[04Dec2026 22:47:17.388] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: coolrain:rain_sounds_glass
+[04Dec2026 22:47:17.388] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: coolrain:rain_sounds_glass_muffled
+[04Dec2026 22:47:17.388] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: coolrain:rain_sounds_lava
+[04Dec2026 22:47:17.388] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: coolrain:rain_sounds_metal
+[04Dec2026 22:47:17.388] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: coolrain:rain_sounds_metal_muffled
+[04Dec2026 22:47:17.388] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: coolrain:rain_sounds_noteblock
+[04Dec2026 22:47:17.388] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: coolrain:rain_sounds_water
+[04Dec2026 22:47:17.389] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:tail_swipe
+[04Dec2026 22:47:17.389] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:therizinosaurus_notice
+[04Dec2026 22:47:17.389] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: average_prehistory:tyrannosaurus_bite
+[04Dec2026 22:47:17.389] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: average_prehistory:tyrannosaurus_death
+[04Dec2026 22:47:17.389] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: average_prehistory:tyrannosaurus_hurt
+[04Dec2026 22:47:17.389] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: average_prehistory:tyrannosaurus_idle
+[04Dec2026 22:47:17.389] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: average_prehistory:tyrannosaurus_step
+[04Dec2026 22:47:17.389] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: waves:waves.waves_breaking
+[04Dec2026 22:47:17.389] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: particlerain:weather.sandstorm
+[04Dec2026 22:47:17.389] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: particlerain:weather.sandstorm.above
+[04Dec2026 22:47:17.389] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: particlerain:weather.snow
+[04Dec2026 22:47:17.389] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: particlerain:weather.snow.above
+[04Dec2026 22:47:17.406] [Worker-ResourceReload-0/INFO] [Sound Physics - General/]: Using Cloth Config GUI
+[04Dec2026 22:47:17.541] [Worker-ResourceReload-1/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=9'
+[04Dec2026 22:47:17.541] [Worker-ResourceReload-1/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=8'
+[04Dec2026 22:47:17.541] [Worker-ResourceReload-1/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=7'
+[04Dec2026 22:47:17.541] [Worker-ResourceReload-1/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=10'
+[04Dec2026 22:47:17.541] [Worker-ResourceReload-1/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=11'
+[04Dec2026 22:47:17.541] [Worker-ResourceReload-1/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=12'
+[04Dec2026 22:47:17.542] [Worker-ResourceReload-1/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=13'
+[04Dec2026 22:47:17.542] [Worker-ResourceReload-1/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=14'
+[04Dec2026 22:47:17.542] [Worker-ResourceReload-1/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=15'
+[04Dec2026 22:47:17.542] [Worker-ResourceReload-1/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=6'
+[04Dec2026 22:47:17.542] [Worker-ResourceReload-1/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=5'
+[04Dec2026 22:47:17.542] [Worker-ResourceReload-1/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=4'
+[04Dec2026 22:47:17.542] [Worker-ResourceReload-1/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=3'
+[04Dec2026 22:47:17.542] [Worker-ResourceReload-1/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=2'
+[04Dec2026 22:47:17.542] [Worker-ResourceReload-1/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=1'
+[04Dec2026 22:47:17.542] [Worker-ResourceReload-1/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=0'
+[04Dec2026 22:47:17.664] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Found status: UP_TO_DATE Current: 47.4.28 Target: null
+[04Dec2026 22:47:18.417] [Render thread/INFO] [com.barlinc.unusual_prehistory.UnusualPrehistory2/]: Validated 39 custom entity pose names.
+[04Dec2026 22:47:18.530] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:item.goat_horn.play
+[04Dec2026 22:47:18.530] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[04Dec2026 22:47:18.531] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:mosasaurus_attack
+[04Dec2026 22:47:18.531] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:mosasaurus_death
+[04Dec2026 22:47:18.531] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:mosasaurus_hurt
+[04Dec2026 22:47:18.531] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:mosasaurus_idle
+[04Dec2026 22:47:18.573] [Render thread/INFO] [com.mojang.blaze3d.audio.Library/]: OpenAL initialized on device OpenAL Soft on Наушники (G435 Bluetooth Gaming Headset Stereo)
+[04Dec2026 22:47:18.573] [Render thread/INFO] [Sound Physics - General/]: Initializing Sound Physics
+[04Dec2026 22:47:18.573] [Render thread/INFO] [Sound Physics - General/]: EFX Extension recognized
+[04Dec2026 22:47:18.573] [Render thread/INFO] [Sound Physics - General/]: Max auxiliary sends: 4
+[04Dec2026 22:47:18.578] [Render thread/INFO] [Sound Physics - General/]: Aux slot 1 created
+[04Dec2026 22:47:18.578] [Render thread/INFO] [Sound Physics - General/]: Aux slot 2 created
+[04Dec2026 22:47:18.578] [Render thread/INFO] [Sound Physics - General/]: Aux slot 3 created
+[04Dec2026 22:47:18.578] [Render thread/INFO] [Sound Physics - General/]: Aux slot 4 created
+[04Dec2026 22:47:18.583] [Render thread/INFO] [Sound Physics - General/]: EFX ready
+[04Dec2026 22:47:18.585] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Sound engine started
+[04Dec2026 22:47:18.701] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x4 minecraft:textures/atlas/blocks.png-atlas
+[04Dec2026 22:47:18.822] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
+[04Dec2026 22:47:18.825] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[04Dec2026 22:47:18.833] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[04Dec2026 22:47:18.840] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[04Dec2026 22:47:18.877] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
+[04Dec2026 22:47:18.878] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x64x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[04Dec2026 22:47:18.880] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[04Dec2026 22:47:18.882] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[04Dec2026 22:47:19.064] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[04Dec2026 22:47:19.141] [Render thread/INFO] [BetterClouds/]: [BetterClouds] Reloading cloud renderer...
+[04Dec2026 22:47:19.166] [Render thread/INFO] [BetterClouds/]: [BetterClouds] Framebuffer complete. useStencilTextureFallback=false, useDepthWriteFallback=false
+[04Dec2026 22:47:19.167] [Render thread/INFO] [BetterClouds/]: [BetterClouds] Cloud renderer initialized
+[04Dec2026 22:47:19.167] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
+[04Dec2026 22:47:19.181] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x0 minecraft:textures/atlas/paintings.png-atlas
+[04Dec2026 22:47:19.183] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x128x0 minecraft:textures/atlas/mob_effects.png-atlas
+[04Dec2026 22:47:19.187] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader preloaded 179 jsons
+[04Dec2026 22:47:19.190] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 jei:textures/atlas/gui.png-atlas
+[04Dec2026 22:47:19.491] [Realms Notification Availability checker #1/INFO] [com.mojang.realmsclient.client.RealmsClient/]: Could not authorize you against Realms server: java.lang.NullPointerException
+[04Dec2026 22:47:21.296] [Render thread/WARN] [ModernFix/]: Game took 21.835 seconds to start
+[04Dec2026 22:47:40.854] [Render thread/INFO] [com.sk89q.worldedit.extension.platform.PlatformCommandManager/]: Registering commands with com.sk89q.worldedit.forge.ForgePlatform
+[04Dec2026 22:47:41.417] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 8 recipes
+[04Dec2026 22:47:41.491] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 1558 advancements
+[04Dec2026 22:47:41.499] [Render thread/INFO] [io.redspace.simpleblood.IronsSimpleBloodMod/]: Loaded 8 blood type(s)
+[04Dec2026 22:47:41.524] [Render thread/WARN] [ModernFix/]: Initial datapack load took 1.437 s
+[04Dec2026 22:47:41.645] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Starting integrated minecraft server version 1.20.1
+[04Dec2026 22:47:41.645] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[04Dec2026 22:47:41.975] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[04Dec2026 22:47:42.700] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[04Dec2026 22:47:42.719] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[04Dec2026 22:47:43.058] [Server thread/INFO] [net.minecraftforge.server.permission.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
+[04Dec2026 22:47:43.063] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 1071 ms
+[04Dec2026 22:47:43.095] [Server thread/INFO] [ModernFix/]: Instantiating Mojang DFU
+[04Dec2026 22:47:43.551] [Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 188 Datafixer optimizations took 94 milliseconds
+[04Dec2026 22:47:44.269] [Server thread/INFO] [patchouli/]: Sending reload packet to clients
+[04Dec2026 22:47:44.415] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing view distance to 12, from 10
+[04Dec2026 22:47:44.417] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing simulation distance to 12, from 0
+[04Dec2026 22:47:44.478] [Render thread/WARN] [io.netty.util.internal.SystemPropertyUtil/]: Unable to parse the boolean system property 'java.net.preferIPv6Addresses':system - using the default value: false
+[04Dec2026 22:47:44.748] [Netty Local Client IO #0/INFO] [net.minecraftforge.network.NetworkHooks/]: Connected to a modded server.
+[04Dec2026 22:47:44.837] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Morplin[local:E:4c904c83] logged in with entity id 29 at (18.403112735561315, 0.0, 22.115650381877902)
+[04Dec2026 22:47:44.854] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player Morplin
+[04Dec2026 22:47:44.888] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Morplin joined the game
+[04Dec2026 22:47:44.950] [Render thread/WARN] [mixin/]: Error loading class: net/fabricmc/fabric/api/blockview/v2/FabricBlockView (java.lang.ClassNotFoundException: net.fabricmc.fabric.api.blockview.v2.FabricBlockView)
+[04Dec2026 22:47:44.952] [Render thread/WARN] [mixin/]: Error loading class: net/fabricmc/fabric/api/rendering/data/v1/RenderAttachedBlockView (java.lang.ClassNotFoundException: net.fabricmc.fabric.api.rendering.data.v1.RenderAttachedBlockView)
+[04Dec2026 22:47:44.996] [Render thread/INFO] [ChunkBuilder/]: Started 6 worker threads
+[04Dec2026 22:47:45.083] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/thylacine_embryo
+[04Dec2026 22:47:45.084] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/desmatosuchus_egg
+[04Dec2026 22:47:45.084] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/pterodactylus_egg
+[04Dec2026 22:47:45.084] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/bennettitales
+[04Dec2026 22:47:45.084] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/brontoscorpio_embryo
+[04Dec2026 22:47:45.085] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/onchopristis_sac
+[04Dec2026 22:47:45.085] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/dunkleosteus_sac
+[04Dec2026 22:47:45.085] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/rhizodus_roe
+[04Dec2026 22:47:45.085] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/ammonite_eggs
+[04Dec2026 22:47:45.085] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/kimmeridgebrachypteraeschnidium_eggs
+[04Dec2026 22:47:45.086] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/megalania_egg
+[04Dec2026 22:47:45.086] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/raiguenrayun
+[04Dec2026 22:47:45.086] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/stethacanthus_sac
+[04Dec2026 22:47:45.086] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/talpanas_egg
+[04Dec2026 22:47:45.086] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/cycad_seedling
+[04Dec2026 22:47:45.087] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/brachyphyllum
+[04Dec2026 22:47:45.087] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/hesperornis_egg
+[04Dec2026 22:47:45.087] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/kentrosaurus_egg
+[04Dec2026 22:47:45.087] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/velociraptor_egg
+[04Dec2026 22:47:45.087] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/aethophyllum
+[04Dec2026 22:47:45.087] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/telecrex_egg
+[04Dec2026 22:47:45.087] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/ginkgo_sapling
+[04Dec2026 22:47:45.088] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/rhynia
+[04Dec2026 22:47:45.088] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/praepusa_embryo
+[04Dec2026 22:47:45.088] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/metriorhynchus_embryo
+[04Dec2026 22:47:45.088] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/carnotaurus_egg
+[04Dec2026 22:47:45.088] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/leefructus
+[04Dec2026 22:47:45.088] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/ichthyosaurus_embryo
+[04Dec2026 22:47:45.089] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/tartuosteus_roe
+[04Dec2026 22:47:45.089] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/leedsichthys_roe
+[04Dec2026 22:47:45.089] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/lorrainosaurus_embryo
+[04Dec2026 22:47:45.089] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/anurognathus_egg
+[04Dec2026 22:47:45.090] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/tempskya
+[04Dec2026 22:47:45.090] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/lobe_finned_fish_roe
+[04Dec2026 22:47:45.090] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/arthropleura_eggs
+[04Dec2026 22:47:45.090] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/cameroceras_eggs
+[04Dec2026 22:47:45.090] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/kaprosuchus_egg
+[04Dec2026 22:47:45.090] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/metasequoia_sapling
+[04Dec2026 22:47:45.091] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/diplocaulus_eggs
+[04Dec2026 22:47:45.091] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/majungasaurus_egg
+[04Dec2026 22:47:45.091] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/woolly_mammoth_embryo
+[04Dec2026 22:47:45.091] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/prototaxites_cluster
+[04Dec2026 22:47:45.091] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/calamophyton
+[04Dec2026 22:47:45.092] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/pachycephalosaurus_egg
+[04Dec2026 22:47:45.092] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/mosasaurus_embryo
+[04Dec2026 22:47:45.092] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/lystrosaurus_egg
+[04Dec2026 22:47:45.092] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/jawless_fish_roe
+[04Dec2026 22:47:45.092] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/ulughbegsaurus_egg
+[04Dec2026 22:47:45.092] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/hynerpeton_eggs
+[04Dec2026 22:47:45.093] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/delitzschala_stalk
+[04Dec2026 22:47:45.093] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/zhangsolva_bloom
+[04Dec2026 22:47:45.093] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/leptictidium_embryo
+[04Dec2026 22:47:45.094] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/hibbertopterus_eggs
+[04Dec2026 22:47:45.094] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/pachyrhinosaurus_egg
+[04Dec2026 22:47:45.094] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/dryophyllum_sapling
+[04Dec2026 22:47:45.094] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/psilopterus_egg
+[04Dec2026 22:47:45.095] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/concavenator_egg
+[04Dec2026 22:47:45.095] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/lepidodendron_cone
+[04Dec2026 22:47:45.096] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/cooksonia
+[04Dec2026 22:47:45.096] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/coelacanthus_roe
+[04Dec2026 22:47:45.096] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/nihohae_embryo
+[04Dec2026 22:47:45.096] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/quillwort
+[04Dec2026 22:47:45.097] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/guangdedendron
+[04Dec2026 22:47:45.097] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/therizinosaurus_egg
+[04Dec2026 22:47:45.097] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/cryptoclidus_embryo
+[04Dec2026 22:47:45.097] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/brachiosaurus_egg
+[04Dec2026 22:47:45.097] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/aegirocassis_eggs
+[04Dec2026 22:47:45.097] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/dromaeosaurus_egg
+[04Dec2026 22:47:45.097] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/giant_campanile_eggs
+[04Dec2026 22:47:45.103] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Starting JEI...
+[04Dec2026 22:47:45.104] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Configuring JEI...
+[04Dec2026 22:47:45.105] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Configuring JEI took 949.5 microseconds
+[04Dec2026 22:47:45.116] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering item subtypes...
+[04Dec2026 22:47:45.122] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering item subtypes took 5.000 milliseconds
+[04Dec2026 22:47:45.123] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering fluid subtypes...
+[04Dec2026 22:47:45.123] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering fluid subtypes took 670.7 microseconds
+[04Dec2026 22:47:45.126] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering ingredients...
+[04Dec2026 22:47:45.235] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering ingredients: jei:minecraft took 109.1 milliseconds
+[04Dec2026 22:47:45.236] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering ingredients took 109.8 milliseconds
+[04Dec2026 22:47:45.236] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering extra ingredients...
+[04Dec2026 22:47:45.236] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering extra ingredients took 383.1 microseconds
+[04Dec2026 22:47:45.237] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering search ingredient aliases...
+[04Dec2026 22:47:45.237] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering search ingredient aliases took 245.9 microseconds
+[04Dec2026 22:47:45.247] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering Mod Info...
+[04Dec2026 22:47:45.248] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering Mod Info took 410.1 microseconds
+[04Dec2026 22:47:45.262] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering categories...
+[04Dec2026 22:47:45.288] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: jei:minecraft took 25.25 milliseconds
+[04Dec2026 22:47:45.298] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering categories took 36.02 milliseconds
+[04Dec2026 22:47:45.300] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering vanilla category extensions...
+[04Dec2026 22:47:45.306] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering vanilla category extensions took 5.379 milliseconds
+[04Dec2026 22:47:45.307] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipe catalysts...
+[04Dec2026 22:47:45.313] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipe catalysts took 5.108 milliseconds
+[04Dec2026 22:47:45.314] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Building recipe registry...
+[04Dec2026 22:47:45.332] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Building recipe registry took 17.86 milliseconds
+[04Dec2026 22:47:45.333] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering advanced plugins...
+[04Dec2026 22:47:45.336] [Render thread/INFO] [mezz.jei.library.load.registration.AdvancedRegistration/]: Added typed recipe manager plugin: class mezz.jei.library.plugins.vanilla.crafting.FireworkStarRecipeManagerPlugin
+[04Dec2026 22:47:45.338] [Render thread/INFO] [mezz.jei.library.load.registration.AdvancedRegistration/]: Added typed recipe manager plugin: class mezz.jei.library.plugins.vanilla.crafting.FireworkRocketRecipeManagerPlugin
+[04Dec2026 22:47:45.338] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering advanced plugins took 4.486 milliseconds
+[04Dec2026 22:47:45.339] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipes...
+[04Dec2026 22:47:45.757] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering recipes: jei:minecraft took 416.6 milliseconds
+[04Dec2026 22:47:45.801] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering recipes: jei:internal took 42.39 milliseconds
+[04Dec2026 22:47:45.801] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipes took 461.4 milliseconds
+[04Dec2026 22:47:45.814] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipes transfer handlers...
+[04Dec2026 22:47:45.818] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipes transfer handlers took 4.194 milliseconds
+[04Dec2026 22:47:45.819] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Building runtime...
+[04Dec2026 22:47:45.823] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering gui handlers...
+[04Dec2026 22:47:45.834] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering gui handlers took 9.984 milliseconds
+[04Dec2026 22:47:45.837] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering advanced search...
+[04Dec2026 22:47:45.837] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering advanced search took 371.7 microseconds
+[04Dec2026 22:47:45.841] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering Runtime...
+[04Dec2026 22:47:45.843] [Render thread/INFO] [mezz.jei.gui.startup.JeiGuiStarter/]: Starting JEI GUI
+[04Dec2026 22:47:45.846] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Building ingredient list...
+[04Dec2026 22:47:45.870] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Building ingredient list took 23.52 milliseconds
+[04Dec2026 22:47:45.870] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Building ingredient filter...
+[04Dec2026 22:47:46.332] [Render thread/INFO] [mezz.jei.gui.ingredients.IngredientFilter/]: Adding 1941 ingredients
+[04Dec2026 22:47:46.346] [Render thread/INFO] [mezz.jei.gui.ingredients.IngredientFilter/]: Added 1941 ingredients
+[04Dec2026 22:47:46.347] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Building ingredient filter took 477.5 milliseconds
+[04Dec2026 22:47:46.473] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering Runtime: jei:forge_gui took 632.3 milliseconds
+[04Dec2026 22:47:46.474] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering Runtime took 633.2 milliseconds
+[04Dec2026 22:47:46.476] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Building runtime took 656.0 milliseconds
+[04Dec2026 22:47:46.476] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Sending Runtime...
+[04Dec2026 22:47:46.477] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Sending Runtime took 731.7 microseconds
+[04Dec2026 22:47:46.477] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Starting JEI took 1.374 seconds
+[04Dec2026 22:47:46.700] [Render thread/INFO] [BetterClouds/]: [BetterClouds] Framebuffer complete. useStencilTextureFallback=false, useDepthWriteFallback=false
+[04Dec2026 22:47:46.837] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 1306 advancements
+[04Dec2026 22:47:46.849] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 395.5 ?s
+[04Dec2026 22:47:46.853] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 404.0 ?s
+[04Dec2026 22:47:46.865] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 245.0 ?s
+[04Dec2026 22:47:46.919] [Render thread/ERROR] [patchouli/]: Error loading and compiling book unusual_prehistory:paleopedia, using empty contents
+java.lang.RuntimeException: Error building entry unusual_prehistory:mobs/leedsichthys of book unusual_prehistory:paleopedia
+	at vazkii.patchouli.client.book.BookContentsBuilder.lambda$build$2(BookContentsBuilder.java:97) ~[Patchouli-1.20.1-85-FORGE.jar%23178!/:1.20.1-85-FORGE]
+	at java.util.HashMap$Values.forEach(HashMap.java:1065) ~[?:?]
+	at vazkii.patchouli.client.book.BookContentsBuilder.build(BookContentsBuilder.java:93) ~[Patchouli-1.20.1-85-FORGE.jar%23178!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.BookContentsBuilder.loadAndBuildFor(BookContentsBuilder.java:73) ~[Patchouli-1.20.1-85-FORGE.jar%23178!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.common.book.Book.reloadContents(Book.java:194) ~[Patchouli-1.20.1-85-FORGE.jar%23178!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.common.book.BookRegistry.reloadContents(BookRegistry.java:99) ~[Patchouli-1.20.1-85-FORGE.jar%23178!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.ClientBookRegistry.reload(ClientBookRegistry.java:64) ~[Patchouli-1.20.1-85-FORGE.jar%23178!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.base.ClientAdvancements.onClientPacket(ClientAdvancements.java:34) ~[Patchouli-1.20.1-85-FORGE.jar%23178!/:1.20.1-85-FORGE]
+	at net.minecraft.client.multiplayer.ClientAdvancements.handler$zzc000$patchouli_onSync(ClientAdvancements.java:1017) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.client.multiplayer.ClientAdvancements.m_104399_(ClientAdvancements.java:67) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.client.multiplayer.ClientPacketListener.m_5498_(ClientPacketListener.java:1316) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.network.protocol.game.ClientboundUpdateAdvancementsPacket.m_5797_(ClientboundUpdateAdvancementsPacket.java:51) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.network.protocol.game.ClientboundUpdateAdvancementsPacket.m_5797_(ClientboundUpdateAdvancementsPacket.java:16) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.network.protocol.PacketUtils.m_263899_(PacketUtils.java:22) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_6367_(BlockableEventLoop.java:156) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.ReentrantBlockableEventLoop.m_6367_(ReentrantBlockableEventLoop.java:23) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_7245_(BlockableEventLoop.java:130) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_18699_(BlockableEventLoop.java:115) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.client.Minecraft.m_91383_(Minecraft.java:1106) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.client.Minecraft.m_91374_(Minecraft.java:718) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.client.main.Main.main(Main.java:218) ~[minecraft-1.20.1-client.jar:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:569) ~[?:?]
+	at net.minecraftforge.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:111) ~[fmlloader-1.20.1-47.4.28.jar:?]
+	at net.minecraftforge.fml.loading.targets.CommonLaunchHandler.clientService(CommonLaunchHandler.java:99) ~[fmlloader-1.20.1-47.4.28.jar:?]
+	at net.minecraftforge.fml.loading.targets.CommonClientLaunchHandler.lambda$makeService$0(CommonClientLaunchHandler.java:25) ~[fmlloader-1.20.1-47.4.28.jar:?]
+	at cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.Launcher.run(Launcher.java:108) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.Launcher.main(Launcher.java:78) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:141) ~[bootstraplauncher-1.1.2.jar:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:569) ~[?:?]
+	at io.github.zekerzhayard.forgewrapper.installer.Main.main(Main.java:67) ~[?:?]
+	at org.prismlauncher.launcher.impl.StandardLauncher.launch(StandardLauncher.java:115) ~[?:?]
+	at org.prismlauncher.EntryPoint.listen(EntryPoint.java:129) ~[?:?]
+	at org.prismlauncher.EntryPoint.main(EntryPoint.java:70) ~[?:?]
+Caused by: java.lang.RuntimeException: Error while building entry unusual_prehistory:mobs/leedsichthys page 1 of book unusual_prehistory:paleopedia
+	at vazkii.patchouli.client.book.BookEntry.build(BookEntry.java:242) ~[Patchouli-1.20.1-85-FORGE.jar%23178!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.BookContentsBuilder.lambda$build$2(BookContentsBuilder.java:95) ~[Patchouli-1.20.1-85-FORGE.jar%23178!/:1.20.1-85-FORGE]
+	... 43 more
+Caused by: java.lang.RuntimeException: Malformed item ID 
+	at vazkii.patchouli.common.util.ItemStackUtil.parseItemStackString(ItemStackUtil.java:53) ~[Patchouli-1.20.1-85-FORGE.jar%23178!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.common.util.ItemStackUtil.loadStackFromString(ItemStackUtil.java:89) ~[Patchouli-1.20.1-85-FORGE.jar%23178!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.common.util.ItemStackUtil.loadStackListFromString(ItemStackUtil.java:104) ~[Patchouli-1.20.1-85-FORGE.jar%23178!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.template.variable.ItemStackArrayVariableSerializer.fromNonArray(ItemStackArrayVariableSerializer.java:37) ~[Patchouli-1.20.1-85-FORGE.jar%23178!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.template.variable.ItemStackArrayVariableSerializer.fromJson(ItemStackArrayVariableSerializer.java:29) ~[Patchouli-1.20.1-85-FORGE.jar%23178!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.template.variable.ItemStackArrayVariableSerializer.fromJson(ItemStackArrayVariableSerializer.java:14) ~[Patchouli-1.20.1-85-FORGE.jar%23178!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.template.variable.Variable.as(Variable.java:31) ~[Patchouli-1.20.1-85-FORGE.jar%23178!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.template.component.ComponentItemStack.onVariablesAvailable(ComponentItemStack.java:38) ~[Patchouli-1.20.1-85-FORGE.jar%23178!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.template.VariableAssigner.assignVariableHolders(VariableAssigner.java:49) ~[Patchouli-1.20.1-85-FORGE.jar%23178!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.template.TemplateComponent.compile(TemplateComponent.java:52) ~[Patchouli-1.20.1-85-FORGE.jar%23178!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.template.BookTemplate.compile(BookTemplate.java:115) ~[Patchouli-1.20.1-85-FORGE.jar%23178!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.template.BookTemplate.compile(BookTemplate.java:110) ~[Patchouli-1.20.1-85-FORGE.jar%23178!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.page.PageTemplate.build(PageTemplate.java:29) ~[Patchouli-1.20.1-85-FORGE.jar%23178!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.BookEntry.build(BookEntry.java:238) ~[Patchouli-1.20.1-85-FORGE.jar%23178!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.BookContentsBuilder.lambda$build$2(BookContentsBuilder.java:95) ~[Patchouli-1.20.1-85-FORGE.jar%23178!/:1.20.1-85-FORGE]
+	... 43 more
+[04Dec2026 22:47:46.922] [Render thread/INFO] [ModernFix/]: Cleared 0 unneeded book NBT tags
+[04Dec2026 22:47:47.263] [Render thread/WARN] [ModernFix/]: Time from main menu to in-game was 5.7371817 seconds
+[04Dec2026 22:47:47.264] [Render thread/WARN] [ModernFix/]: Total time to load game and open world was 27.572182 seconds
+[04Dec2026 22:47:50.219] [Server thread/WARN] [net.minecraft.world.entity.EntityType/]: Exception loading entity: 
+java.lang.IllegalArgumentException: Unsupported mob type for FollowOwnerGoal
+	at net.minecraft.world.entity.ai.goal.FollowOwnerGoal.<init>(FollowOwnerGoal.java:47) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at com.barlinc.unusual_prehistory.entity.mob.mesozoic.Archelon$ArchelonFollowOwnerGoal.<init>(Archelon.java:311) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.mesozoic.Archelon.m_8099_(Archelon.java:104) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at net.minecraft.world.entity.Mob.<init>(Mob.java:135) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.PathfinderMob.<init>(PathfinderMob.java:14) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.AgeableMob.<init>(AgeableMob.java:29) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.animal.Animal.<init>(Animal.java:40) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.TamableAnimal.<init>(TamableAnimal.java:28) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at com.barlinc.unusual_prehistory.entity.mob.base.PrehistoricMob.<init>(PrehistoricMob.java:100) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.base.PrehistoricAquaticMob.<init>(PrehistoricAquaticMob.java:57) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.base.PrehistoricAmphibiousMob.<init>(PrehistoricAmphibiousMob.java:18) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.mesozoic.Archelon.<init>(Archelon.java:80) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at net.minecraft.world.entity.EntityType.m_20615_(EntityType.java:525) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.EntityType.m_185996_(EntityType.java:530) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at java.util.Optional.map(Optional.java:260) ~[?:?]
+	at net.minecraft.world.entity.EntityType.m_20642_(EntityType.java:529) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.EntityType.m_20669_(EntityType.java:607) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.EntityType.m_20645_(EntityType.java:563) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.commands.SummonCommand.m_269066_(SummonCommand.java:67) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.commands.SummonCommand.m_245828_(SummonCommand.java:86) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.commands.SummonCommand.m_244861_(SummonCommand.java:47) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at com.mojang.brigadier.CommandDispatcher.execute(CommandDispatcher.java:264) ~[brigadier-1.1.8.jar%2398!/:?]
+	at net.minecraft.commands.Commands.m_242674_(Commands.java:257) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.m_246958_(ServerGamePacketListenerImpl.java:1250) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.m_244885_(ServerGamePacketListenerImpl.java:1227) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_18693_(BlockableEventLoop.java:67) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768) ~[?:?]
+	at net.minecraft.server.TickTask.run(TickTask.java:18) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_6367_(BlockableEventLoop.java:156) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.ReentrantBlockableEventLoop.m_6367_(ReentrantBlockableEventLoop.java:23) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_6367_(MinecraftServer.java:770) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_6367_(MinecraftServer.java:161) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_7245_(BlockableEventLoop.java:130) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_129961_(MinecraftServer.java:753) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_7245_(MinecraftServer.java:747) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_18699_(BlockableEventLoop.java:115) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_130012_(MinecraftServer.java:732) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_130011_(MinecraftServer.java:665) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_206580_(MinecraftServer.java:251) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at java.lang.Thread.run(Thread.java:840) ~[?:?]
+[04Dec2026 22:47:50.233] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Unable to summon entity
+[04Dec2026 22:47:51.270] [Render thread/INFO] [BetterClouds/]: [BetterClouds] Framebuffer complete. useStencilTextureFallback=false, useDepthWriteFallback=false
+[04Dec2026 22:47:52.113] [Server thread/WARN] [net.minecraft.world.entity.EntityType/]: Exception loading entity: 
+java.lang.IllegalArgumentException: Unsupported mob type for FollowOwnerGoal
+	at net.minecraft.world.entity.ai.goal.FollowOwnerGoal.<init>(FollowOwnerGoal.java:47) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at com.barlinc.unusual_prehistory.entity.mob.mesozoic.Archelon$ArchelonFollowOwnerGoal.<init>(Archelon.java:311) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.mesozoic.Archelon.m_8099_(Archelon.java:104) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at net.minecraft.world.entity.Mob.<init>(Mob.java:135) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.PathfinderMob.<init>(PathfinderMob.java:14) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.AgeableMob.<init>(AgeableMob.java:29) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.animal.Animal.<init>(Animal.java:40) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.TamableAnimal.<init>(TamableAnimal.java:28) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at com.barlinc.unusual_prehistory.entity.mob.base.PrehistoricMob.<init>(PrehistoricMob.java:100) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.base.PrehistoricAquaticMob.<init>(PrehistoricAquaticMob.java:57) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.base.PrehistoricAmphibiousMob.<init>(PrehistoricAmphibiousMob.java:18) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.mesozoic.Archelon.<init>(Archelon.java:80) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at net.minecraft.world.entity.EntityType.m_20615_(EntityType.java:525) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.EntityType.m_185996_(EntityType.java:530) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at java.util.Optional.map(Optional.java:260) ~[?:?]
+	at net.minecraft.world.entity.EntityType.m_20642_(EntityType.java:529) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.EntityType.m_20669_(EntityType.java:607) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.EntityType.m_20645_(EntityType.java:563) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.commands.SummonCommand.m_269066_(SummonCommand.java:67) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.commands.SummonCommand.m_245828_(SummonCommand.java:86) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.commands.SummonCommand.m_244861_(SummonCommand.java:47) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at com.mojang.brigadier.CommandDispatcher.execute(CommandDispatcher.java:264) ~[brigadier-1.1.8.jar%2398!/:?]
+	at net.minecraft.commands.Commands.m_242674_(Commands.java:257) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.m_246958_(ServerGamePacketListenerImpl.java:1250) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.m_244885_(ServerGamePacketListenerImpl.java:1227) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_18693_(BlockableEventLoop.java:67) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768) ~[?:?]
+	at net.minecraft.server.TickTask.run(TickTask.java:18) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_6367_(BlockableEventLoop.java:156) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.ReentrantBlockableEventLoop.m_6367_(ReentrantBlockableEventLoop.java:23) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_6367_(MinecraftServer.java:770) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_6367_(MinecraftServer.java:161) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_7245_(BlockableEventLoop.java:130) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_129961_(MinecraftServer.java:753) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_7245_(MinecraftServer.java:747) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_18701_(BlockableEventLoop.java:139) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.mixinextras$bridge$m_18701_$236(MinecraftServer.java) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.wrapOperation$zcn000$managedBlock(MinecraftServer.java:1856) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_130012_(MinecraftServer.java:733) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_130011_(MinecraftServer.java:665) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_206580_(MinecraftServer.java:251) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at java.lang.Thread.run(Thread.java:840) ~[?:?]
+[04Dec2026 22:47:52.121] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Unable to summon entity
+[04Dec2026 22:47:54.691] [Server thread/WARN] [net.minecraft.world.entity.EntityType/]: Exception loading entity: 
+java.lang.IllegalArgumentException: Unsupported mob type for FollowOwnerGoal
+	at net.minecraft.world.entity.ai.goal.FollowOwnerGoal.<init>(FollowOwnerGoal.java:47) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at com.barlinc.unusual_prehistory.entity.mob.mesozoic.Archelon$ArchelonFollowOwnerGoal.<init>(Archelon.java:311) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.mesozoic.Archelon.m_8099_(Archelon.java:104) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at net.minecraft.world.entity.Mob.<init>(Mob.java:135) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.PathfinderMob.<init>(PathfinderMob.java:14) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.AgeableMob.<init>(AgeableMob.java:29) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.animal.Animal.<init>(Animal.java:40) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.TamableAnimal.<init>(TamableAnimal.java:28) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at com.barlinc.unusual_prehistory.entity.mob.base.PrehistoricMob.<init>(PrehistoricMob.java:100) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.base.PrehistoricAquaticMob.<init>(PrehistoricAquaticMob.java:57) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.base.PrehistoricAmphibiousMob.<init>(PrehistoricAmphibiousMob.java:18) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.mesozoic.Archelon.<init>(Archelon.java:80) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at net.minecraft.world.entity.EntityType.m_20615_(EntityType.java:525) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.EntityType.m_185996_(EntityType.java:530) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at java.util.Optional.map(Optional.java:260) ~[?:?]
+	at net.minecraft.world.entity.EntityType.m_20642_(EntityType.java:529) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.EntityType.m_20669_(EntityType.java:607) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.EntityType.m_20645_(EntityType.java:563) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.commands.SummonCommand.m_269066_(SummonCommand.java:67) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.commands.SummonCommand.m_245828_(SummonCommand.java:86) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.commands.SummonCommand.m_244861_(SummonCommand.java:47) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at com.mojang.brigadier.CommandDispatcher.execute(CommandDispatcher.java:264) ~[brigadier-1.1.8.jar%2398!/:?]
+	at net.minecraft.commands.Commands.m_242674_(Commands.java:257) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.m_246958_(ServerGamePacketListenerImpl.java:1250) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.m_244885_(ServerGamePacketListenerImpl.java:1227) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_18693_(BlockableEventLoop.java:67) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768) ~[?:?]
+	at net.minecraft.server.TickTask.run(TickTask.java:18) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_6367_(BlockableEventLoop.java:156) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.ReentrantBlockableEventLoop.m_6367_(ReentrantBlockableEventLoop.java:23) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_6367_(MinecraftServer.java:770) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_6367_(MinecraftServer.java:161) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_7245_(BlockableEventLoop.java:130) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_129961_(MinecraftServer.java:753) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_7245_(MinecraftServer.java:747) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_18701_(BlockableEventLoop.java:139) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.mixinextras$bridge$m_18701_$236(MinecraftServer.java) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.wrapOperation$zcn000$managedBlock(MinecraftServer.java:1856) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_130012_(MinecraftServer.java:733) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_130011_(MinecraftServer.java:665) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_206580_(MinecraftServer.java:251) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at java.lang.Thread.run(Thread.java:840) ~[?:?]
+[04Dec2026 22:47:54.702] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Unable to summon entity
+[04Dec2026 22:47:56.961] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Morplin: Set own game mode to Spectator Mode]
+[04Dec2026 22:47:56.963] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Set own game mode to Spectator Mode
+[04Dec2026 22:47:58.094] [Server thread/WARN] [net.minecraft.world.entity.EntityType/]: Exception loading entity: 
+java.lang.IllegalArgumentException: Unsupported mob type for FollowOwnerGoal
+	at net.minecraft.world.entity.ai.goal.FollowOwnerGoal.<init>(FollowOwnerGoal.java:47) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at com.barlinc.unusual_prehistory.entity.mob.mesozoic.Archelon$ArchelonFollowOwnerGoal.<init>(Archelon.java:311) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.mesozoic.Archelon.m_8099_(Archelon.java:104) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at net.minecraft.world.entity.Mob.<init>(Mob.java:135) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.PathfinderMob.<init>(PathfinderMob.java:14) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.AgeableMob.<init>(AgeableMob.java:29) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.animal.Animal.<init>(Animal.java:40) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.TamableAnimal.<init>(TamableAnimal.java:28) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at com.barlinc.unusual_prehistory.entity.mob.base.PrehistoricMob.<init>(PrehistoricMob.java:100) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.base.PrehistoricAquaticMob.<init>(PrehistoricAquaticMob.java:57) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.base.PrehistoricAmphibiousMob.<init>(PrehistoricAmphibiousMob.java:18) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.mesozoic.Archelon.<init>(Archelon.java:80) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at net.minecraft.world.entity.EntityType.m_20615_(EntityType.java:525) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.EntityType.m_185996_(EntityType.java:530) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at java.util.Optional.map(Optional.java:260) ~[?:?]
+	at net.minecraft.world.entity.EntityType.m_20642_(EntityType.java:529) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.EntityType.m_20669_(EntityType.java:607) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.EntityType.m_20645_(EntityType.java:563) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.commands.SummonCommand.m_269066_(SummonCommand.java:67) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.commands.SummonCommand.m_245828_(SummonCommand.java:86) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.commands.SummonCommand.m_244861_(SummonCommand.java:47) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at com.mojang.brigadier.CommandDispatcher.execute(CommandDispatcher.java:264) ~[brigadier-1.1.8.jar%2398!/:?]
+	at net.minecraft.commands.Commands.m_242674_(Commands.java:257) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.m_246958_(ServerGamePacketListenerImpl.java:1250) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.m_244885_(ServerGamePacketListenerImpl.java:1227) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_18693_(BlockableEventLoop.java:67) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768) ~[?:?]
+	at net.minecraft.server.TickTask.run(TickTask.java:18) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_6367_(BlockableEventLoop.java:156) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.ReentrantBlockableEventLoop.m_6367_(ReentrantBlockableEventLoop.java:23) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_6367_(MinecraftServer.java:770) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_6367_(MinecraftServer.java:161) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_7245_(BlockableEventLoop.java:130) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_129961_(MinecraftServer.java:753) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_7245_(MinecraftServer.java:747) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_18701_(BlockableEventLoop.java:139) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.mixinextras$bridge$m_18701_$236(MinecraftServer.java) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.wrapOperation$zcn000$managedBlock(MinecraftServer.java:1856) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_130012_(MinecraftServer.java:733) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_130011_(MinecraftServer.java:665) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_206580_(MinecraftServer.java:251) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at java.lang.Thread.run(Thread.java:840) ~[?:?]
+[04Dec2026 22:47:58.095] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Unable to summon entity
+[04Dec2026 22:48:00.880] [Server thread/WARN] [net.minecraft.world.entity.EntityType/]: Exception loading entity: 
+java.lang.IllegalArgumentException: Unsupported mob type for FollowOwnerGoal
+	at net.minecraft.world.entity.ai.goal.FollowOwnerGoal.<init>(FollowOwnerGoal.java:47) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at com.barlinc.unusual_prehistory.entity.mob.mesozoic.Archelon$ArchelonFollowOwnerGoal.<init>(Archelon.java:311) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.mesozoic.Archelon.m_8099_(Archelon.java:104) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at net.minecraft.world.entity.Mob.<init>(Mob.java:135) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.PathfinderMob.<init>(PathfinderMob.java:14) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.AgeableMob.<init>(AgeableMob.java:29) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.animal.Animal.<init>(Animal.java:40) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.TamableAnimal.<init>(TamableAnimal.java:28) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at com.barlinc.unusual_prehistory.entity.mob.base.PrehistoricMob.<init>(PrehistoricMob.java:100) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.base.PrehistoricAquaticMob.<init>(PrehistoricAquaticMob.java:57) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.base.PrehistoricAmphibiousMob.<init>(PrehistoricAmphibiousMob.java:18) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.mesozoic.Archelon.<init>(Archelon.java:80) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at net.minecraft.world.entity.EntityType.m_20615_(EntityType.java:525) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.EntityType.m_185996_(EntityType.java:530) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at java.util.Optional.map(Optional.java:260) ~[?:?]
+	at net.minecraft.world.entity.EntityType.m_20642_(EntityType.java:529) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.EntityType.m_20669_(EntityType.java:607) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.EntityType.m_20645_(EntityType.java:563) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.commands.SummonCommand.m_269066_(SummonCommand.java:67) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.commands.SummonCommand.m_245828_(SummonCommand.java:86) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.commands.SummonCommand.m_244861_(SummonCommand.java:47) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at com.mojang.brigadier.CommandDispatcher.execute(CommandDispatcher.java:264) ~[brigadier-1.1.8.jar%2398!/:?]
+	at net.minecraft.commands.Commands.m_242674_(Commands.java:257) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.m_246958_(ServerGamePacketListenerImpl.java:1250) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.m_244885_(ServerGamePacketListenerImpl.java:1227) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_18693_(BlockableEventLoop.java:67) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768) ~[?:?]
+	at net.minecraft.server.TickTask.run(TickTask.java:18) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_6367_(BlockableEventLoop.java:156) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.ReentrantBlockableEventLoop.m_6367_(ReentrantBlockableEventLoop.java:23) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_6367_(MinecraftServer.java:770) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_6367_(MinecraftServer.java:161) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_7245_(BlockableEventLoop.java:130) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_129961_(MinecraftServer.java:753) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_7245_(MinecraftServer.java:747) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_18701_(BlockableEventLoop.java:139) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.mixinextras$bridge$m_18701_$236(MinecraftServer.java) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.wrapOperation$zcn000$managedBlock(MinecraftServer.java:1856) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_130012_(MinecraftServer.java:733) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_130011_(MinecraftServer.java:665) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_206580_(MinecraftServer.java:251) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at java.lang.Thread.run(Thread.java:840) ~[?:?]
+[04Dec2026 22:48:00.889] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Unable to summon entity
+[04Dec2026 22:48:01.558] [Server thread/WARN] [net.minecraft.world.entity.EntityType/]: Exception loading entity: 
+java.lang.IllegalArgumentException: Unsupported mob type for FollowOwnerGoal
+	at net.minecraft.world.entity.ai.goal.FollowOwnerGoal.<init>(FollowOwnerGoal.java:47) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at com.barlinc.unusual_prehistory.entity.mob.mesozoic.Archelon$ArchelonFollowOwnerGoal.<init>(Archelon.java:311) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.mesozoic.Archelon.m_8099_(Archelon.java:104) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at net.minecraft.world.entity.Mob.<init>(Mob.java:135) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.PathfinderMob.<init>(PathfinderMob.java:14) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.AgeableMob.<init>(AgeableMob.java:29) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.animal.Animal.<init>(Animal.java:40) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.TamableAnimal.<init>(TamableAnimal.java:28) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at com.barlinc.unusual_prehistory.entity.mob.base.PrehistoricMob.<init>(PrehistoricMob.java:100) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.base.PrehistoricAquaticMob.<init>(PrehistoricAquaticMob.java:57) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.base.PrehistoricAmphibiousMob.<init>(PrehistoricAmphibiousMob.java:18) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.mesozoic.Archelon.<init>(Archelon.java:80) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at net.minecraft.world.entity.EntityType.m_20615_(EntityType.java:525) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.EntityType.m_185996_(EntityType.java:530) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at java.util.Optional.map(Optional.java:260) ~[?:?]
+	at net.minecraft.world.entity.EntityType.m_20642_(EntityType.java:529) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.EntityType.m_20669_(EntityType.java:607) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.EntityType.m_20645_(EntityType.java:563) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.commands.SummonCommand.m_269066_(SummonCommand.java:67) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.commands.SummonCommand.m_245828_(SummonCommand.java:86) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.commands.SummonCommand.m_244861_(SummonCommand.java:47) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at com.mojang.brigadier.CommandDispatcher.execute(CommandDispatcher.java:264) ~[brigadier-1.1.8.jar%2398!/:?]
+	at net.minecraft.commands.Commands.m_242674_(Commands.java:257) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.m_246958_(ServerGamePacketListenerImpl.java:1250) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.m_244885_(ServerGamePacketListenerImpl.java:1227) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_18693_(BlockableEventLoop.java:67) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768) ~[?:?]
+	at net.minecraft.server.TickTask.run(TickTask.java:18) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_6367_(BlockableEventLoop.java:156) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.ReentrantBlockableEventLoop.m_6367_(ReentrantBlockableEventLoop.java:23) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_6367_(MinecraftServer.java:770) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_6367_(MinecraftServer.java:161) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_7245_(BlockableEventLoop.java:130) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_129961_(MinecraftServer.java:753) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_7245_(MinecraftServer.java:747) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_18701_(BlockableEventLoop.java:139) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.mixinextras$bridge$m_18701_$236(MinecraftServer.java) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.wrapOperation$zcn000$managedBlock(MinecraftServer.java:1856) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_130012_(MinecraftServer.java:733) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_130011_(MinecraftServer.java:665) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_206580_(MinecraftServer.java:251) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at java.lang.Thread.run(Thread.java:840) ~[?:?]
+[04Dec2026 22:48:01.566] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Unable to summon entity
+[04Dec2026 22:48:03.610] [Server thread/WARN] [net.minecraft.world.entity.EntityType/]: Exception loading entity: 
+java.lang.IllegalArgumentException: Unsupported mob type for FollowOwnerGoal
+	at net.minecraft.world.entity.ai.goal.FollowOwnerGoal.<init>(FollowOwnerGoal.java:47) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at com.barlinc.unusual_prehistory.entity.mob.mesozoic.Archelon$ArchelonFollowOwnerGoal.<init>(Archelon.java:311) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.mesozoic.Archelon.m_8099_(Archelon.java:104) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at net.minecraft.world.entity.Mob.<init>(Mob.java:135) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.PathfinderMob.<init>(PathfinderMob.java:14) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.AgeableMob.<init>(AgeableMob.java:29) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.animal.Animal.<init>(Animal.java:40) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.TamableAnimal.<init>(TamableAnimal.java:28) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at com.barlinc.unusual_prehistory.entity.mob.base.PrehistoricMob.<init>(PrehistoricMob.java:100) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.base.PrehistoricAquaticMob.<init>(PrehistoricAquaticMob.java:57) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.base.PrehistoricAmphibiousMob.<init>(PrehistoricAmphibiousMob.java:18) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.mesozoic.Archelon.<init>(Archelon.java:80) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at net.minecraft.world.entity.EntityType.m_20615_(EntityType.java:525) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.EntityType.m_185996_(EntityType.java:530) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at java.util.Optional.map(Optional.java:260) ~[?:?]
+	at net.minecraft.world.entity.EntityType.m_20642_(EntityType.java:529) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.EntityType.m_20669_(EntityType.java:607) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.EntityType.m_20645_(EntityType.java:563) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.commands.SummonCommand.m_269066_(SummonCommand.java:67) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.commands.SummonCommand.m_245828_(SummonCommand.java:86) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.commands.SummonCommand.m_244863_(SummonCommand.java:44) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at com.mojang.brigadier.CommandDispatcher.execute(CommandDispatcher.java:264) ~[brigadier-1.1.8.jar%2398!/:?]
+	at net.minecraft.commands.Commands.m_242674_(Commands.java:257) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.m_246958_(ServerGamePacketListenerImpl.java:1250) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.m_244885_(ServerGamePacketListenerImpl.java:1227) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_18693_(BlockableEventLoop.java:67) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768) ~[?:?]
+	at net.minecraft.server.TickTask.run(TickTask.java:18) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_6367_(BlockableEventLoop.java:156) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.ReentrantBlockableEventLoop.m_6367_(ReentrantBlockableEventLoop.java:23) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_6367_(MinecraftServer.java:770) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_6367_(MinecraftServer.java:161) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_7245_(BlockableEventLoop.java:130) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_129961_(MinecraftServer.java:753) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_7245_(MinecraftServer.java:747) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_18701_(BlockableEventLoop.java:139) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.mixinextras$bridge$m_18701_$236(MinecraftServer.java) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.wrapOperation$zcn000$managedBlock(MinecraftServer.java:1856) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_130012_(MinecraftServer.java:733) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_130011_(MinecraftServer.java:665) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_206580_(MinecraftServer.java:251) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at java.lang.Thread.run(Thread.java:840) ~[?:?]
+[04Dec2026 22:48:03.618] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Unable to summon entity
+[04Dec2026 22:48:06.100] [Server thread/WARN] [net.minecraft.world.entity.EntityType/]: Exception loading entity: 
+java.lang.IllegalArgumentException: Unsupported mob type for FollowOwnerGoal
+	at net.minecraft.world.entity.ai.goal.FollowOwnerGoal.<init>(FollowOwnerGoal.java:47) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at com.barlinc.unusual_prehistory.entity.mob.mesozoic.Archelon$ArchelonFollowOwnerGoal.<init>(Archelon.java:311) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.mesozoic.Archelon.m_8099_(Archelon.java:104) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at net.minecraft.world.entity.Mob.<init>(Mob.java:135) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.PathfinderMob.<init>(PathfinderMob.java:14) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.AgeableMob.<init>(AgeableMob.java:29) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.animal.Animal.<init>(Animal.java:40) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.TamableAnimal.<init>(TamableAnimal.java:28) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at com.barlinc.unusual_prehistory.entity.mob.base.PrehistoricMob.<init>(PrehistoricMob.java:100) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.base.PrehistoricAquaticMob.<init>(PrehistoricAquaticMob.java:57) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.base.PrehistoricAmphibiousMob.<init>(PrehistoricAmphibiousMob.java:18) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at com.barlinc.unusual_prehistory.entity.mob.mesozoic.Archelon.<init>(Archelon.java:80) ~[Unusual-Prehistory-2-1.20.1-1.4.3%20(3).jar%23182!/:1.20.1-1.4.3]
+	at net.minecraft.world.entity.EntityType.m_20615_(EntityType.java:525) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.EntityType.m_185996_(EntityType.java:530) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at java.util.Optional.map(Optional.java:260) ~[?:?]
+	at net.minecraft.world.entity.EntityType.m_20642_(EntityType.java:529) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.EntityType.m_20669_(EntityType.java:607) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.world.entity.EntityType.m_20645_(EntityType.java:563) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.commands.SummonCommand.m_269066_(SummonCommand.java:67) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.commands.SummonCommand.m_245828_(SummonCommand.java:86) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.commands.SummonCommand.m_244863_(SummonCommand.java:44) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at com.mojang.brigadier.CommandDispatcher.execute(CommandDispatcher.java:264) ~[brigadier-1.1.8.jar%2398!/:?]
+	at net.minecraft.commands.Commands.m_242674_(Commands.java:257) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.m_246958_(ServerGamePacketListenerImpl.java:1250) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.m_244885_(ServerGamePacketListenerImpl.java:1227) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_18693_(BlockableEventLoop.java:67) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768) ~[?:?]
+	at net.minecraft.server.TickTask.run(TickTask.java:18) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_6367_(BlockableEventLoop.java:156) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.ReentrantBlockableEventLoop.m_6367_(ReentrantBlockableEventLoop.java:23) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_6367_(MinecraftServer.java:770) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_6367_(MinecraftServer.java:161) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_7245_(BlockableEventLoop.java:130) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_129961_(MinecraftServer.java:753) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_7245_(MinecraftServer.java:747) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_18699_(BlockableEventLoop.java:115) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_130012_(MinecraftServer.java:732) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_130011_(MinecraftServer.java:665) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at net.minecraft.server.MinecraftServer.m_206580_(MinecraftServer.java:251) ~[client-1.20.1-20230612.114412-srg.jar%23185!/:?]
+	at java.lang.Thread.run(Thread.java:840) ~[?:?]
+[04Dec2026 22:48:06.104] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Unable to summon entity
+[04Dec2026 22:48:08.026] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Morplin: Set own game mode to Creative Mode]
+[04Dec2026 22:48:08.029] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Set own game mode to Creative Mode
+[04Dec2026 22:48:08.247] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
+[04Dec2026 22:48:08.291] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[04Dec2026 22:48:08.302] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[04Dec2026 22:48:08.304] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[04Dec2026 22:48:08.484] [Render thread/INFO] [mezz.jei.library.startup.JeiStarter/]: Stopping JEI
+[04Dec2026 22:48:08.484] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Sending Runtime Unavailable...
+[04Dec2026 22:48:08.485] [Render thread/INFO] [mezz.jei.forge.plugins.forge.ForgeGuiPlugin/]: Stopping JEI GUI
+[04Dec2026 22:48:08.488] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Sending Runtime Unavailable took 2.918 milliseconds
+[04Dec2026 22:48:08.500] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Morplin lost connection: Disconnected
+[04Dec2026 22:48:08.500] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Morplin left the game
+[04Dec2026 22:48:08.524] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Stopping singleplayer server as player logged out
+[04Dec2026 22:48:08.571] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[04Dec2026 22:48:08.572] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[04Dec2026 22:48:08.572] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[04Dec2026 22:48:08.619] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[04Dec2026 22:48:08.643] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[04Dec2026 22:48:08.644] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[04Dec2026 22:48:08.666] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (New World (2)): All chunks are saved
+[04Dec2026 22:48:08.666] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[04Dec2026 22:48:08.666] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[04Dec2026 22:48:08.666] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
+[04Dec2026 22:48:08.702] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
+[04Dec2026 22:48:08.969] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Stopping!
