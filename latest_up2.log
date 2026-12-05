@@ -1,0 +1,870 @@
+[05Dec2026 03:46:33.624] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--username, Morplin, --version, 1.20.1, --gameDir, C:/Users/Admin/Desktop/Новая папка/ПАРОЛ/Games/ElyPrismLauncher/instances/UP2/minecraft, --assetsDir, C:/Users/Admin/Desktop/Новая папка/ПАРОЛ/Games/ElyPrismLauncher/assets, --assetIndex, 5, --uuid, 738468ec5be041e6ab83c3d790237780, --accessToken, ????????, --userType, msa, --versionType, release, --launchTarget, forgeclient, --fml.forgeVersion, 47.4.28, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --width, 854, --height, 480]
+[05Dec2026 03:46:33.627] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.15 by Microsoft; OS Windows 10 arch amd64 version 10.0
+[05Dec2026 03:46:33.934] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow
+[05Dec2026 03:46:34.018] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.6
+[05Dec2026 03:46:34.292] [main/INFO] [EARLYDISPLAY/]: Requested GL version 4.6 got version 4.6
+[05Dec2026 03:46:34.364] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/Admin/Desktop/Новая%20папка/ПАРОЛ/Games/ElyPrismLauncher/libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar%23142!/ Service=ModLauncher Env=CLIENT
+[05Dec2026 03:46:34.413] [pool-2-thread-1/INFO] [EARLYDISPLAY/]: GL info: Intel(R) UHD Graphics GL version 4.6.0 - Build 32.0.101.7088, Intel
+[05Dec2026 03:46:34.735] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\Admin\Desktop\Новая папка\ПАРОЛ\Games\ElyPrismLauncher\libraries\net\minecraftforge\fmlcore\1.20.1-47.4.28\fmlcore-1.20.1-47.4.28.jar is missing mods.toml file
+[05Dec2026 03:46:34.740] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\Admin\Desktop\Новая папка\ПАРОЛ\Games\ElyPrismLauncher\libraries\net\minecraftforge\javafmllanguage\1.20.1-47.4.28\javafmllanguage-1.20.1-47.4.28.jar is missing mods.toml file
+[05Dec2026 03:46:34.744] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\Admin\Desktop\Новая папка\ПАРОЛ\Games\ElyPrismLauncher\libraries\net\minecraftforge\lowcodelanguage\1.20.1-47.4.28\lowcodelanguage-1.20.1-47.4.28.jar is missing mods.toml file
+[05Dec2026 03:46:34.749] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\Admin\Desktop\Новая папка\ПАРОЛ\Games\ElyPrismLauncher\libraries\net\minecraftforge\mclanguage\1.20.1-47.4.28\mclanguage-1.20.1-47.4.28.jar is missing mods.toml file
+[05Dec2026 03:46:34.957] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 16 dependencies adding them to mods collection
+[05Dec2026 03:46:36.184] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[05Dec2026 03:46:36.207] [main/ERROR] [mixin/]: Mixin config yacl.mixins.json does not specify "minVersion" property
+[05Dec2026 03:46:36.256] [main/INFO] [mixin/]: Successfully loaded Mixin Connector [com.sonicether.soundphysics.MixinConnector]
+[05Dec2026 03:46:36.258] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclient' with arguments [--version, 1.20.1, --gameDir, C:\Users\Admin\Desktop\Новая папка\ПАРОЛ\Games\ElyPrismLauncher\instances\UP2\minecraft, --assetsDir, C:\Users\Admin\Desktop\Новая папка\ПАРОЛ\Games\ElyPrismLauncher\assets, --uuid, 738468ec5be041e6ab83c3d790237780, --username, Morplin, --assetIndex, 5, --accessToken, ????????, --userType, msa, --versionType, release, --width, 854, --height, 480]
+[05Dec2026 03:46:36.436] [main/INFO] [ModernFix/]: Loaded configuration file for ModernFix 5.28.0+mc1.20.1: 110 options available, 0 override(s) found
+[05Dec2026 03:46:36.437] [main/INFO] [ModernFix/]: Applying Nashorn fix
+[05Dec2026 03:46:36.450] [main/INFO] [ModernFix/]: Applied Forge config corruption patch
+[05Dec2026 03:46:36.453] [main/INFO] [ModernFix/]: Configuring Minecraft's max.bg.threads option with 9 threads
+[05Dec2026 03:46:36.546] [main/INFO] [BadOptimizations/]: Config version: 6
+[05Dec2026 03:46:36.546] [main/INFO] [BadOptimizations/]: BadOptimizations config dump:
+[05Dec2026 03:46:36.546] [main/INFO] [BadOptimizations/]: enable_toast_optimizations: true
+[05Dec2026 03:46:36.546] [main/INFO] [BadOptimizations/]: ignore_mod_incompatibilities: false
+[05Dec2026 03:46:36.546] [main/INFO] [BadOptimizations/]: lightmap_time_change_needed_for_update: 80
+[05Dec2026 03:46:36.546] [main/INFO] [BadOptimizations/]: enable_lightmap_caching: true
+[05Dec2026 03:46:36.547] [main/INFO] [BadOptimizations/]: enable_particle_manager_optimization: true
+[05Dec2026 03:46:36.547] [main/INFO] [BadOptimizations/]: enable_entity_renderer_caching: true
+[05Dec2026 03:46:36.547] [main/INFO] [BadOptimizations/]: log_config: true
+[05Dec2026 03:46:36.547] [main/INFO] [BadOptimizations/]: enable_remove_redundant_fov_calculations: true
+[05Dec2026 03:46:36.547] [main/INFO] [BadOptimizations/]: config_version: 6
+[05Dec2026 03:46:36.547] [main/INFO] [BadOptimizations/]: enable_sky_angle_caching_in_worldrenderer: true
+[05Dec2026 03:46:36.547] [main/INFO] [BadOptimizations/]: enable_block_entity_renderer_caching: true
+[05Dec2026 03:46:36.547] [main/INFO] [BadOptimizations/]: skycolor_time_change_needed_for_update: 3
+[05Dec2026 03:46:36.547] [main/INFO] [BadOptimizations/]: enable_entity_flag_caching: true
+[05Dec2026 03:46:36.547] [main/INFO] [BadOptimizations/]: ignore_mod_cache_hooks: false
+[05Dec2026 03:46:36.547] [main/INFO] [BadOptimizations/]: enable_debug_renderer_disable_if_not_needed: true
+[05Dec2026 03:46:36.547] [main/INFO] [BadOptimizations/]: enable_sky_color_caching: true
+[05Dec2026 03:46:36.547] [main/INFO] [BadOptimizations/]: enable_remove_tutorial_if_not_demo: true
+[05Dec2026 03:46:36.547] [main/INFO] [BadOptimizations/]: show_f3_text: true
+[05Dec2026 03:46:36.561] [main/INFO] [Embeddium/]: Loaded configuration file for Embeddium: 70 options available, 0 override(s) found
+[05Dec2026 03:46:36.564] [main/INFO] [Embeddium-GraphicsAdapterProbe/]: Searching for graphics cards...
+[05Dec2026 03:46:36.855] [main/INFO] [Embeddium-GraphicsAdapterProbe/]: Found graphics card: GraphicsAdapterInfo[vendor=UNKNOWN, name=Meta Virtual Monitor, version=DriverVersion=15.52.32.370]
+[05Dec2026 03:46:36.855] [main/INFO] [Embeddium-GraphicsAdapterProbe/]: Found graphics card: GraphicsAdapterInfo[vendor=INTEL, name=Intel(R) UHD Graphics, version=DriverVersion=32.0.101.7088]
+[05Dec2026 03:46:36.855] [main/INFO] [Embeddium-GraphicsAdapterProbe/]: Found graphics card: GraphicsAdapterInfo[vendor=NVIDIA, name=NVIDIA GeForce RTX 3050 Laptop GPU, version=DriverVersion=32.0.16.1088]
+[05Dec2026 03:46:36.860] [main/WARN] [Embeddium-Workarounds/]: Embeddium has applied one or more workarounds to prevent crashes or other issues on your system: [NVIDIA_THREADED_OPTIMIZATIONS]
+[05Dec2026 03:46:36.860] [main/WARN] [Embeddium-Workarounds/]: This is not necessarily an issue, but it may result in certain features or optimizations being disabled. You can sometimes fix these issues by upgrading your graphics driver.
+[05Dec2026 03:46:37.502] [main/WARN] [mixin/]: Error loading class: net/coderbot/iris/pipeline/newshader/ExtendedShader (java.lang.ClassNotFoundException: net.coderbot.iris.pipeline.newshader.ExtendedShader)
+[05Dec2026 03:46:37.504] [main/WARN] [mixin/]: Error loading class: net/coderbot/iris/pipeline/newshader/fallback/FallbackShader (java.lang.ClassNotFoundException: net.coderbot.iris.pipeline.newshader.fallback.FallbackShader)
+[05Dec2026 03:46:37.615] [main/WARN] [mixin/]: Error loading class: org/jetbrains/annotations/ApiStatus$Internal (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$Internal)
+[05Dec2026 03:46:37.712] [main/WARN] [mixin/]: Redundant @Unique on injector method onGetMaxLocalRawBrightness(Lnet/minecraft/world/level/ServerLevelAccessor;Lnet/minecraft/core/BlockPos;)I in peaceful_nights-common.mixins.json:MonsterMixin. Injectors are implicitly unique
+[05Dec2026 03:46:37.712] [main/WARN] [mixin/]: Redundant @Unique on injector method onGetMaxLocalRawBrightness(Lnet/minecraft/world/level/ServerLevelAccessor;Lnet/minecraft/core/BlockPos;I)I in peaceful_nights-common.mixins.json:MonsterMixin. Injectors are implicitly unique
+[05Dec2026 03:46:37.712] [main/WARN] [mixin/]: Redundant @Unique on injector method onCheckMonsterSpawnRules(Lnet/minecraft/world/level/ServerLevelAccessor;Lnet/minecraft/core/BlockPos;Lnet/minecraft/util/RandomSource;Lcom/llamalad7/mixinextras/injector/wrapoperation/Operation;Lnet/minecraft/world/entity/EntityType;)Z in peaceful_nights-common.mixins.json:MonsterMixin. Injectors are implicitly unique
+[05Dec2026 03:46:37.719] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.4.1).
+[05Dec2026 03:46:39.074] [pool-4-thread-1/INFO] [net.minecraft.server.Bootstrap/]: ModernFix reached bootstrap stage (8.112 s after launch)
+[05Dec2026 03:46:39.159] [pool-4-thread-1/WARN] [mixin/]: @Final field delegatesByName:Ljava/util/Map; in modernfix-modernfix.mixins.json:perf.forge_registry_alloc.ForgeRegistryMixin should be final
+[05Dec2026 03:46:39.159] [pool-4-thread-1/WARN] [mixin/]: @Final field delegatesByValue:Ljava/util/Map; in modernfix-modernfix.mixins.json:perf.forge_registry_alloc.ForgeRegistryMixin should be final
+[05Dec2026 03:46:39.809] [pool-4-thread-1/INFO] [net.minecraft.server.Bootstrap/]: Vanilla bootstrap took 717 milliseconds
+[05Dec2026 03:46:40.185] [pool-4-thread-1/WARN] [mixin/]: Redundant @Unique on injector method onGetMaxLocalRawBrightness(Lnet/minecraft/world/level/ServerLevelAccessor;Lnet/minecraft/core/BlockPos;)I in peaceful_nights-common.mixins.json:MonsterMixin. Injectors are implicitly unique
+[05Dec2026 03:46:40.185] [pool-4-thread-1/WARN] [mixin/]: Redundant @Unique on injector method onGetMaxLocalRawBrightness(Lnet/minecraft/world/level/ServerLevelAccessor;Lnet/minecraft/core/BlockPos;I)I in peaceful_nights-common.mixins.json:MonsterMixin. Injectors are implicitly unique
+[05Dec2026 03:46:40.185] [pool-4-thread-1/WARN] [mixin/]: Redundant @Unique on injector method onCheckMonsterSpawnRules(Lnet/minecraft/world/level/ServerLevelAccessor;Lnet/minecraft/core/BlockPos;Lnet/minecraft/util/RandomSource;Lcom/llamalad7/mixinextras/injector/wrapoperation/Operation;Lnet/minecraft/world/entity/EntityType;)Z in peaceful_nights-common.mixins.json:MonsterMixin. Injectors are implicitly unique
+[05Dec2026 03:46:42.316] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Admin/Desktop/Новая%20папка/ПАРОЛ/Games/ElyPrismLauncher/libraries/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-srg.jar%23187!/assets/.mcassetsroot' uses unexpected schema
+[05Dec2026 03:46:42.317] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Admin/Desktop/Новая%20папка/ПАРОЛ/Games/ElyPrismLauncher/libraries/net/minecraft/client/1.20.1-20230612.114412/client-1.20.1-20230612.114412-srg.jar%23187!/data/.mcassetsroot' uses unexpected schema
+[05Dec2026 03:46:42.336] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: authHost='https://account.ely.by/api/authserver', accountsHost='https://account.ely.by/api/mojang', sessionHost='https://account.ely.by/api/authlib-injector/sessionserver', servicesHost='https://account.ely.by/api/mojang/services', name='ELY'
+[05Dec2026 03:46:42.348] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Morplin
+[05Dec2026 03:46:42.433] [Render thread/INFO] [ModernFix/]: Bypassed Mojang DFU
+[05Dec2026 03:46:42.559] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.1 build 7
+[05Dec2026 03:46:42.612] [Render thread/WARN] [Embeddium-NvidiaWorkarounds/]: Applying workaround: Prevent the NVIDIA OpenGL driver from using broken optimizations (NVIDIA_THREADED_OPTIMIZATIONS)
+[05Dec2026 03:46:42.638] [Render thread/INFO] [Embeddium-PostlaunchChecks/]: OpenGL Vendor: Intel
+[05Dec2026 03:46:42.638] [Render thread/INFO] [Embeddium-PostlaunchChecks/]: OpenGL Renderer: Intel(R) UHD Graphics
+[05Dec2026 03:46:42.638] [Render thread/INFO] [Embeddium-PostlaunchChecks/]: OpenGL Version: 4.6.0 - Build 32.0.101.7088
+[05Dec2026 03:46:42.770] [Render thread/INFO] [BetterClouds/PreLaunch/]: [BetterClouds/PreLaunch] Initializing OpenGL compat
+[05Dec2026 03:46:42.849] [modloading-worker-0/INFO] [dynamiclights/]: [Dynamic Lights] Registering server started event ...
+[05Dec2026 03:46:42.871] [modloading-worker-0/INFO] [STDOUT/]: [dev.tr7zw.trender.gui.impl.client.LibGuiClient:onInitializeClient:37]: [TRender] Initializing Client...
+[05Dec2026 03:46:42.903] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.28, for MC 1.20.1 with MCP 20230612.114412
+[05Dec2026 03:46:42.903] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.28 Initialized
+[05Dec2026 03:46:42.916] [modloading-worker-0/INFO] [YetAnotherConfigLib/]: Deserializing Config from 'C:\Users\Admin\Desktop\Новая папка\ПАРОЛ\Games\ElyPrismLauncher\instances\UP2\minecraft\config\betterclouds-v1.json'
+[05Dec2026 03:46:42.916] [modloading-worker-0/INFO] [YetAnotherConfigLib/]: Deserializing YACLConfig from 'C:\Users\Admin\Desktop\Новая папка\ПАРОЛ\Games\ElyPrismLauncher\instances\UP2\minecraft\config\yacl.json5'
+[05Dec2026 03:46:43.226] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager...
+[05Dec2026 03:46:43.228] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager took 1.763 milliseconds
+[05Dec2026 03:46:43.748] [Render thread/INFO] [ModernFix/]: Replacing search trees with 'JEI' provider
+[05Dec2026 03:46:44.561] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: vanilla, mod_resources
+[05Dec2026 03:46:44.615] [Worker-ResourceReload-10/INFO] [dynamiclights/]: [Dynamic Lights] Loaded Dynamic Lights by Tschipcraft successfully!
+[05Dec2026 03:46:44.685] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [dynamiclights] Starting version check at https://api.modrinth.com/updates/7YjclEGc/forge_updates.json?forge=only
+[05Dec2026 03:46:44.711] [Worker-ResourceReload-2/WARN] [net.minecraft.client.sounds.SoundManager/]: File minecraft:sounds/entity/pig/step1.ogg does not exist, cannot add it to event unusual_prehistory:cotylorhynchus_step
+[05Dec2026 03:46:44.711] [Worker-ResourceReload-2/WARN] [net.minecraft.client.sounds.SoundManager/]: File minecraft:sounds/entity/pig/step2.ogg does not exist, cannot add it to event unusual_prehistory:cotylorhynchus_step
+[05Dec2026 03:46:44.711] [Worker-ResourceReload-2/WARN] [net.minecraft.client.sounds.SoundManager/]: File minecraft:sounds/entity/pig/step3.ogg does not exist, cannot add it to event unusual_prehistory:cotylorhynchus_step
+[05Dec2026 03:46:44.711] [Worker-ResourceReload-2/WARN] [net.minecraft.client.sounds.SoundManager/]: File minecraft:sounds/entity/pig/step4.ogg does not exist, cannot add it to event unusual_prehistory:cotylorhynchus_step
+[05Dec2026 03:46:44.711] [Worker-ResourceReload-2/WARN] [net.minecraft.client.sounds.SoundManager/]: File minecraft:sounds/entity/pig/step5.ogg does not exist, cannot add it to event unusual_prehistory:cotylorhynchus_step
+[05Dec2026 03:46:44.780] [Worker-ResourceReload-3/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-15.0.06.hex, loading
+[05Dec2026 03:46:45.239] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [dynamiclights] Found status: UP_TO_DATE Current: 1.9+mod Target: null
+[05Dec2026 03:46:45.239] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [sound_physics_remastered] Starting version check at https://update.maxhenkel.de/forge/sound_physics_remastered
+[05Dec2026 03:46:45.472] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [sound_physics_remastered] Found status: AHEAD Current: 1.20.1-1.5.1 Target: null
+[05Dec2026 03:46:45.475] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[05Dec2026 03:46:45.498] [Worker-ResourceReload-8/INFO] [com.sk89q.worldedit.extension.platform.PlatformManager/]: Got request to register class com.sk89q.worldedit.forge.ForgePlatform with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@53477868]
+[05Dec2026 03:46:45.506] [Worker-ResourceReload-8/INFO] [com.sk89q.worldedit.forge.ForgeWorldEdit/]: WorldEdit for Forge (version 7.2.15+6463-5ca4dff) is loaded
+[05Dec2026 03:46:45.516] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Reloading reverb parameters
+[05Dec2026 03:46:45.526] [Render thread/INFO] [BetterClouds/]: [BetterClouds] YACL: initializing compat
+[05Dec2026 03:46:45.530] [Render thread/INFO] [BetterClouds/]: [BetterClouds] DistantHorizons: not loaded
+[05Dec2026 03:46:45.532] [Render thread/INFO] [BetterClouds/]: [BetterClouds] Iris: not loaded
+[05Dec2026 03:46:45.536] [Render thread/INFO] [BetterClouds/]: [BetterClouds] SereneSeasons: not loaded
+[05Dec2026 03:46:45.539] [Render thread/INFO] [BetterClouds/]: [BetterClouds] FabricSeasons: not loaded
+[05Dec2026 03:46:45.541] [Render thread/INFO] [BetterClouds/]: [BetterClouds] EnhancedCelestials: not loaded
+[05Dec2026 03:46:45.566] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:ammonite_death
+[05Dec2026 03:46:45.566] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:ammonite_flop
+[05Dec2026 03:46:45.566] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:ammonite_hurt
+[05Dec2026 03:46:45.566] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:antarcto_death
+[05Dec2026 03:46:45.566] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:antarcto_hurt
+[05Dec2026 03:46:45.567] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:antarcto_idle
+[05Dec2026 03:46:45.567] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:antarctopelta_death
+[05Dec2026 03:46:45.567] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:antarctopelta_hurt
+[05Dec2026 03:46:45.567] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:antarctopelta_idle
+[05Dec2026 03:46:45.567] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:antarctopelta_step
+[05Dec2026 03:46:45.567] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:anuro_death
+[05Dec2026 03:46:45.567] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:anuro_hurt
+[05Dec2026 03:46:45.567] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:anuro_idle
+[05Dec2026 03:46:45.567] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistoricworld:arthropleura_death
+[05Dec2026 03:46:45.567] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistoricworld:arthropleura_hurt
+[05Dec2026 03:46:45.567] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistoricworld:arthropleura_idle
+[05Dec2026 03:46:45.567] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:austro_bite
+[05Dec2026 03:46:45.567] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:austro_death
+[05Dec2026 03:46:45.567] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:austro_hurt
+[05Dec2026 03:46:45.567] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:austro_idle
+[05Dec2026 03:46:45.567] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:austro_preen
+[05Dec2026 03:46:45.568] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:austroraptor_attack
+[05Dec2026 03:46:45.568] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:austroraptor_death
+[05Dec2026 03:46:45.568] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:austroraptor_hiss
+[05Dec2026 03:46:45.568] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:austroraptor_hurt
+[05Dec2026 03:46:45.568] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:austroraptor_idle
+[05Dec2026 03:46:45.568] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:austroraptor_scream
+[05Dec2026 03:46:45.568] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:balaur_death
+[05Dec2026 03:46:45.568] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:balaur_hurt
+[05Dec2026 03:46:45.568] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:balaur_idle
+[05Dec2026 03:46:45.568] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:barinasuchus_bite
+[05Dec2026 03:46:45.568] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:barinasuchus_death
+[05Dec2026 03:46:45.568] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:barinasuchus_hurt
+[05Dec2026 03:46:45.568] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:barinasuchus_idle
+[05Dec2026 03:46:45.568] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:beelze_attack
+[05Dec2026 03:46:45.568] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:beelze_death
+[05Dec2026 03:46:45.568] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:beelze_hurt
+[05Dec2026 03:46:45.568] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:beelze_idle
+[05Dec2026 03:46:45.569] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:brachiosaurus_death
+[05Dec2026 03:46:45.569] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:brachiosaurus_hurt
+[05Dec2026 03:46:45.569] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:brachiosaurus_idle
+[05Dec2026 03:46:45.569] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:brachiosaurus_step
+[05Dec2026 03:46:45.570] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:brachiosaurus_stomp
+[05Dec2026 03:46:45.570] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:brachiosaurus_stomp
+[05Dec2026 03:46:45.570] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:brachiosaurus_toss
+[05Dec2026 03:46:45.570] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistoricworld:carnotaurus_bite
+[05Dec2026 03:46:45.570] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistoricworld:carnotaurus_death
+[05Dec2026 03:46:45.570] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistoricworld:carnotaurus_hurt
+[05Dec2026 03:46:45.570] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistoricworld:carnotaurus_idle
+[05Dec2026 03:46:45.570] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistoricworld:carnotaurus_roar
+[05Dec2026 03:46:45.570] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistoricworld:carnotaurus_step
+[05Dec2026 03:46:45.570] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:cotylorhynchus_burp
+[05Dec2026 03:46:45.570] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:cotylorhynchus_death
+[05Dec2026 03:46:45.570] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:cotylorhynchus_hurt
+[05Dec2026 03:46:45.570] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:cotylorhynchus_idle
+[05Dec2026 03:46:45.570] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:crocarina
+[05Dec2026 03:46:45.570] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:diplo_death
+[05Dec2026 03:46:45.570] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:diplo_hurt
+[05Dec2026 03:46:45.570] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:diplo_idle
+[05Dec2026 03:46:45.570] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:dire_wolf_death
+[05Dec2026 03:46:45.570] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:dire_wolf_growl
+[05Dec2026 03:46:45.571] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:dire_wolf_hurt
+[05Dec2026 03:46:45.571] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:dire_wolf_idle
+[05Dec2026 03:46:45.571] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:dire_wolf_step
+[05Dec2026 03:46:45.571] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:dunk_attack
+[05Dec2026 03:46:45.571] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:dunk_death
+[05Dec2026 03:46:45.571] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:dunk_hurt
+[05Dec2026 03:46:45.571] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:edaphosaurus_death
+[05Dec2026 03:46:45.571] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:edaphosaurus_hurt
+[05Dec2026 03:46:45.571] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:edaphosaurus_idle
+[05Dec2026 03:46:45.571] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:encased_disc
+[05Dec2026 03:46:45.571] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:encrusted_death
+[05Dec2026 03:46:45.571] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:encrusted_hurt
+[05Dec2026 03:46:45.571] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:encrusted_idle
+[05Dec2026 03:46:45.571] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:encrusted_melee
+[05Dec2026 03:46:45.571] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:encrusted_spit
+[05Dec2026 03:46:45.572] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:eryon_death
+[05Dec2026 03:46:45.573] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:eryon_hurt
+[05Dec2026 03:46:45.573] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:eryon_idle
+[05Dec2026 03:46:45.573] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:estemmenosuchus_bellow
+[05Dec2026 03:46:45.573] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:estemmenosuchus_death
+[05Dec2026 03:46:45.573] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:estemmenosuchus_hurt
+[05Dec2026 03:46:45.573] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:estemmenosuchus_idle
+[05Dec2026 03:46:45.573] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:estemmenosuchus_warn
+[05Dec2026 03:46:45.573] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:giganto_death
+[05Dec2026 03:46:45.573] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:giganto_hurt
+[05Dec2026 03:46:45.573] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:giganto_idle
+[05Dec2026 03:46:45.573] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:giganto_trade
+[05Dec2026 03:46:45.573] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:globidens_death
+[05Dec2026 03:46:45.573] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:globidens_hurt
+[05Dec2026 03:46:45.573] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:globidens_idle
+[05Dec2026 03:46:45.573] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:grug_chase
+[05Dec2026 03:46:45.573] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:grug_death
+[05Dec2026 03:46:45.573] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:grug_hurt
+[05Dec2026 03:46:45.573] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:grug_idle
+[05Dec2026 03:46:45.573] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:hwachavenator_acuti_death
+[05Dec2026 03:46:45.573] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:hwachavenator_acuti_hurt
+[05Dec2026 03:46:45.574] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:hwachavenator_acuti_idle
+[05Dec2026 03:46:45.574] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:hwachavenator_acuti_roar
+[05Dec2026 03:46:45.574] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:hwachavenator_fabulosa_death
+[05Dec2026 03:46:45.574] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:hwachavenator_fabulosa_hurt
+[05Dec2026 03:46:45.574] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:hwachavenator_fabulosa_idle
+[05Dec2026 03:46:45.574] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:hwachavenator_fabulosa_roar
+[05Dec2026 03:46:45.574] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:hwachavenator_shoot
+[05Dec2026 03:46:45.574] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:hwachavenator_truculentus_death
+[05Dec2026 03:46:45.574] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:hwachavenator_truculentus_hurt
+[05Dec2026 03:46:45.574] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:hwachavenator_truculentus_idle
+[05Dec2026 03:46:45.574] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:hwachavenator_truculentus_roar
+[05Dec2026 03:46:45.574] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:hwachavenator_venenum_death
+[05Dec2026 03:46:45.574] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:hwachavenator_venenum_hurt
+[05Dec2026 03:46:45.574] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:hwachavenator_venenum_idle
+[05Dec2026 03:46:45.574] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:hwachavenator_venenum_roar
+[05Dec2026 03:46:45.574] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:hyneria_attack
+[05Dec2026 03:46:45.574] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:hyneria_death
+[05Dec2026 03:46:45.574] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:hyneria_hurt
+[05Dec2026 03:46:45.574] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:hyneria_jump
+[05Dec2026 03:46:45.575] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: nirvana:item.use.bong
+[05Dec2026 03:46:45.575] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: nirvana:item.use.herbal_salve
+[05Dec2026 03:46:45.575] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: nirvana:item.use.smoking
+[05Dec2026 03:46:45.575] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:kentrosaurus_death
+[05Dec2026 03:46:45.575] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:kentrosaurus_eat
+[05Dec2026 03:46:45.575] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:kentrosaurus_hurt
+[05Dec2026 03:46:45.575] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:kentrosaurus_idle
+[05Dec2026 03:46:45.575] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:kimmeridgebrachypteraeschnidium_death
+[05Dec2026 03:46:45.575] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:kimmeridgebrachypteraeschnidium_flap
+[05Dec2026 03:46:45.575] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:kimmeridgebrachypteraeschnidium_hurt
+[05Dec2026 03:46:45.575] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:leedsichthys_death
+[05Dec2026 03:46:45.575] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:leedsichthys_flop
+[05Dec2026 03:46:45.575] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:leedsichthys_hurt
+[05Dec2026 03:46:45.575] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:leedsichthys_idle
+[05Dec2026 03:46:45.576] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:majunga_attack
+[05Dec2026 03:46:45.576] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:majunga_death
+[05Dec2026 03:46:45.576] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:majunga_hurt
+[05Dec2026 03:46:45.576] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:majunga_idle
+[05Dec2026 03:46:45.576] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:majunga_step
+[05Dec2026 03:46:45.576] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:majungasaurus_bite
+[05Dec2026 03:46:45.576] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:mammoth_death
+[05Dec2026 03:46:45.576] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:mammoth_hurt
+[05Dec2026 03:46:45.576] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:mammoth_idle
+[05Dec2026 03:46:45.576] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:megalania_bite
+[05Dec2026 03:46:45.576] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:megalania_death
+[05Dec2026 03:46:45.576] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:megalania_hurt
+[05Dec2026 03:46:45.576] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:megalania_idle
+[05Dec2026 03:46:45.576] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:megalania_jumpscare
+[05Dec2026 03:46:45.576] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:megather_death
+[05Dec2026 03:46:45.576] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:megather_hurt
+[05Dec2026 03:46:45.576] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:megather_idle
+[05Dec2026 03:46:45.576] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: nirvana:music.disc.jam
+[05Dec2026 03:46:45.577] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:nyctoraptor_chatter
+[05Dec2026 03:46:45.577] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:nyctoraptor_death
+[05Dec2026 03:46:45.577] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:nyctoraptor_hurt
+[05Dec2026 03:46:45.577] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:nyctoraptor_idle
+[05Dec2026 03:46:45.577] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:opalescence_disc
+[05Dec2026 03:46:45.577] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:oviraptor_death
+[05Dec2026 03:46:45.577] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:oviraptor_hurt
+[05Dec2026 03:46:45.577] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:oviraptor_idle
+[05Dec2026 03:46:45.577] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:pachycephalosaurus_attack
+[05Dec2026 03:46:45.577] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:pachycephalosaurus_death
+[05Dec2026 03:46:45.577] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:pachycephalosaurus_headbutt
+[05Dec2026 03:46:45.577] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:pachycephalosaurus_hurt
+[05Dec2026 03:46:45.578] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:pachycephalosaurus_idle
+[05Dec2026 03:46:45.578] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:pachycephalosaurus_warn
+[05Dec2026 03:46:45.578] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:palaeo_bite
+[05Dec2026 03:46:45.578] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:palaeo_death
+[05Dec2026 03:46:45.578] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:palaeo_hurt
+[05Dec2026 03:46:45.578] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:palaeo_idle
+[05Dec2026 03:46:45.578] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:paracer_death
+[05Dec2026 03:46:45.578] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:paracer_hurt
+[05Dec2026 03:46:45.578] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:paracer_idle
+[05Dec2026 03:46:45.578] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:paracer_stomp
+[05Dec2026 03:46:45.578] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:psilopterus_death
+[05Dec2026 03:46:45.579] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:psilopterus_hurt
+[05Dec2026 03:46:45.579] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:psilopterus_idle
+[05Dec2026 03:46:45.579] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: coolrain:rain_sounds_amethyst
+[05Dec2026 03:46:45.579] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: coolrain:rain_sounds_fabric
+[05Dec2026 03:46:45.579] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: coolrain:rain_sounds_fabric_muffled
+[05Dec2026 03:46:45.579] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: coolrain:rain_sounds_foliage
+[05Dec2026 03:46:45.579] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: coolrain:rain_sounds_glass
+[05Dec2026 03:46:45.579] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: coolrain:rain_sounds_glass_muffled
+[05Dec2026 03:46:45.579] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: coolrain:rain_sounds_lava
+[05Dec2026 03:46:45.579] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: coolrain:rain_sounds_metal
+[05Dec2026 03:46:45.579] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: coolrain:rain_sounds_metal_muffled
+[05Dec2026 03:46:45.579] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: coolrain:rain_sounds_noteblock
+[05Dec2026 03:46:45.580] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: coolrain:rain_sounds_water
+[05Dec2026 03:46:45.580] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:rex_boombox
+[05Dec2026 03:46:45.580] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:sludge_death
+[05Dec2026 03:46:45.580] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:sludge_hurt
+[05Dec2026 03:46:45.580] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:sludge_idle
+[05Dec2026 03:46:45.580] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:sludge_slam
+[05Dec2026 03:46:45.580] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:sludge_slap
+[05Dec2026 03:46:45.580] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:smilodon_death
+[05Dec2026 03:46:45.580] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:smilodon_hurt
+[05Dec2026 03:46:45.580] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:smilodon_idle
+[05Dec2026 03:46:45.580] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:tail_swipe
+[05Dec2026 03:46:45.580] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:tail_swipe
+[05Dec2026 03:46:45.580] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:talpanas_death
+[05Dec2026 03:46:45.580] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:talpanas_hurt
+[05Dec2026 03:46:45.581] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:talpanas_idle
+[05Dec2026 03:46:45.581] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:talpanas_panic
+[05Dec2026 03:46:45.581] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:tar_ambient
+[05Dec2026 03:46:45.581] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:tar_pop
+[05Dec2026 03:46:45.581] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:tarifying_disc
+[05Dec2026 03:46:45.581] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:telecrex_death
+[05Dec2026 03:46:45.581] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:telecrex_flap
+[05Dec2026 03:46:45.581] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:telecrex_hurt
+[05Dec2026 03:46:45.581] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:telecrex_idle
+[05Dec2026 03:46:45.581] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusual_prehistory:therizinosaurus_notice
+[05Dec2026 03:46:45.581] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:triceratops_chatter
+[05Dec2026 03:46:45.581] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:triceratops_death
+[05Dec2026 03:46:45.581] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:triceratops_hurt
+[05Dec2026 03:46:45.581] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:triceratops_idle
+[05Dec2026 03:46:45.581] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:triceratops_warn
+[05Dec2026 03:46:45.581] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:tyrannosaurus_aggressive
+[05Dec2026 03:46:45.581] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:tyrannosaurus_bite
+[05Dec2026 03:46:45.582] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:tyrannosaurus_death
+[05Dec2026 03:46:45.582] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:tyrannosaurus_hurt
+[05Dec2026 03:46:45.582] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:tyrannosaurus_idle
+[05Dec2026 03:46:45.582] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:tyrannosaurus_revive
+[05Dec2026 03:46:45.582] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:tyrannosaurus_roar
+[05Dec2026 03:46:45.582] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:tyrannosaurus_sniff
+[05Dec2026 03:46:45.582] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:tyrannosaurus_step
+[05Dec2026 03:46:45.582] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:tyrannosaurus_stomp_attack
+[05Dec2026 03:46:45.582] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:tyrannosaurus_tail_swipe
+[05Dec2026 03:46:45.582] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:ulughbegsaurus_bite
+[05Dec2026 03:46:45.582] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:ulughbegsaurus_death
+[05Dec2026 03:46:45.582] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:ulughbegsaurus_hurt
+[05Dec2026 03:46:45.582] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:ulughbegsaurus_idle
+[05Dec2026 03:46:45.582] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:unicorn_death
+[05Dec2026 03:46:45.582] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:unicorn_hurt
+[05Dec2026 03:46:45.582] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:unicorn_idle
+[05Dec2026 03:46:45.582] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:velociraptor_attack
+[05Dec2026 03:46:45.582] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:velociraptor_death
+[05Dec2026 03:46:45.582] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:velociraptor_hurt
+[05Dec2026 03:46:45.582] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:velociraptor_idle
+[05Dec2026 03:46:45.582] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:velociraptor_search
+[05Dec2026 03:46:45.582] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: waves:waves.waves_breaking
+[05Dec2026 03:46:45.582] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: particlerain:weather.sandstorm
+[05Dec2026 03:46:45.582] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: particlerain:weather.sandstorm.above
+[05Dec2026 03:46:45.582] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: particlerain:weather.snow
+[05Dec2026 03:46:45.582] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: particlerain:weather.snow.above
+[05Dec2026 03:46:45.582] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Unknown sound in sound rate config: unusualprehistory:zulogae_disc
+[05Dec2026 03:46:45.597] [Worker-ResourceReload-1/INFO] [Sound Physics - General/]: Using Cloth Config GUI
+[05Dec2026 03:46:45.697] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=9'
+[05Dec2026 03:46:45.698] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=8'
+[05Dec2026 03:46:45.698] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=7'
+[05Dec2026 03:46:45.698] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=10'
+[05Dec2026 03:46:45.698] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=11'
+[05Dec2026 03:46:45.698] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=12'
+[05Dec2026 03:46:45.698] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=13'
+[05Dec2026 03:46:45.698] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=14'
+[05Dec2026 03:46:45.698] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=15'
+[05Dec2026 03:46:45.698] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=6'
+[05Dec2026 03:46:45.698] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=5'
+[05Dec2026 03:46:45.698] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=4'
+[05Dec2026 03:46:45.698] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=3'
+[05Dec2026 03:46:45.698] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=2'
+[05Dec2026 03:46:45.698] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=1'
+[05Dec2026 03:46:45.698] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/tar.json' missing model for variant: 'unusual_prehistory:tar#level=0'
+[05Dec2026 03:46:45.723] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/cotylorhynchus_egg.json' missing model for variant: 'unusual_prehistory:cotylorhynchus_egg#hatch=2'
+[05Dec2026 03:46:45.723] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/cotylorhynchus_egg.json' missing model for variant: 'unusual_prehistory:cotylorhynchus_egg#hatch=1'
+[05Dec2026 03:46:45.723] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Exception loading blockstate definition: 'unusual_prehistory:blockstates/cotylorhynchus_egg.json' missing model for variant: 'unusual_prehistory:cotylorhynchus_egg#hatch=0'
+[05Dec2026 03:46:45.729] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:ammonite_spawn_egg#inventory' referenced from: unusual_prehistory:ammonite_spawn_egg#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/ammonite_spawn_egg.json
+[05Dec2026 03:46:45.729] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:cameroceras_spawn_egg#inventory' referenced from: unusual_prehistory:cameroceras_spawn_egg#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/cameroceras_spawn_egg.json
+[05Dec2026 03:46:45.730] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:giant_campanile_spawn_egg#inventory' referenced from: unusual_prehistory:giant_campanile_spawn_egg#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/giant_campanile_spawn_egg.json
+[05Dec2026 03:46:45.730] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:bananogmius_spawn_egg#inventory' referenced from: unusual_prehistory:bananogmius_spawn_egg#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/bananogmius_spawn_egg.json
+[05Dec2026 03:46:45.730] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:cryptoclidus_spawn_egg#inventory' referenced from: unusual_prehistory:cryptoclidus_spawn_egg#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/cryptoclidus_spawn_egg.json
+[05Dec2026 03:46:45.730] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:arthropleura_spawn_egg#inventory' referenced from: unusual_prehistory:arthropleura_spawn_egg#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/arthropleura_spawn_egg.json
+[05Dec2026 03:46:45.730] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:forcipule_fossil#inventory' referenced from: unusual_prehistory:forcipule_fossil#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/forcipule_fossil.json
+[05Dec2026 03:46:45.730] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:brown_mushroom_on_a_stick#inventory' referenced from: unusual_prehistory:brown_mushroom_on_a_stick#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/brown_mushroom_on_a_stick.json
+[05Dec2026 03:46:45.730] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:spiral_fossil#inventory' referenced from: unusual_prehistory:spiral_fossil#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/spiral_fossil.json
+[05Dec2026 03:46:45.730] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:rocket_fossil#inventory' referenced from: unusual_prehistory:rocket_fossil#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/rocket_fossil.json
+[05Dec2026 03:46:45.730] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:pillar_fossil#inventory' referenced from: unusual_prehistory:pillar_fossil#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/pillar_fossil.json
+[05Dec2026 03:46:45.730] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:velociraptor_feather#inventory' referenced from: unusual_prehistory:velociraptor_feather#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/velociraptor_feather.json
+[05Dec2026 03:46:45.730] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:cryptic_fossil#inventory' referenced from: unusual_prehistory:cryptic_fossil#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/cryptic_fossil.json
+[05Dec2026 03:46:45.730] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:pachyrhinosaurus_spawn_egg#inventory' referenced from: unusual_prehistory:pachyrhinosaurus_spawn_egg#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/pachyrhinosaurus_spawn_egg.json
+[05Dec2026 03:46:45.731] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:nose_bump_fossil#inventory' referenced from: unusual_prehistory:nose_bump_fossil#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/nose_bump_fossil.json
+[05Dec2026 03:46:45.731] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:cryptoclidus_embryo#inventory' referenced from: unusual_prehistory:cryptoclidus_embryo#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/cryptoclidus_embryo.json
+[05Dec2026 03:46:45.731] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:velociraptor_spawn_egg#inventory' referenced from: unusual_prehistory:velociraptor_spawn_egg#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/velociraptor_spawn_egg.json
+[05Dec2026 03:46:45.731] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:petrified_egg#inventory' referenced from: unusual_prehistory:petrified_egg#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/petrified_egg.json
+[05Dec2026 03:46:45.731] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:velociraptor_egg#inventory' referenced from: unusual_prehistory:velociraptor_egg#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/velociraptor_egg.json
+[05Dec2026 03:46:45.732] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:brontoscorpio_spawn_egg#inventory' referenced from: unusual_prehistory:brontoscorpio_spawn_egg#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/brontoscorpio_spawn_egg.json
+[05Dec2026 03:46:45.732] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:rhizodus_spawn_egg#inventory' referenced from: unusual_prehistory:rhizodus_spawn_egg#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/rhizodus_spawn_egg.json
+[05Dec2026 03:46:45.732] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:thylacine_spawn_egg#inventory' referenced from: unusual_prehistory:thylacine_spawn_egg#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/thylacine_spawn_egg.json
+[05Dec2026 03:46:45.732] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:thunderous_fossil#inventory' referenced from: unusual_prehistory:thunderous_fossil#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/thunderous_fossil.json
+[05Dec2026 03:46:45.732] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:suction_fossil#inventory' referenced from: unusual_prehistory:suction_fossil#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/suction_fossil.json
+[05Dec2026 03:46:45.732] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:striped_pelt#inventory' referenced from: unusual_prehistory:striped_pelt#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/striped_pelt.json
+[05Dec2026 03:46:45.732] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:brontoscorpio_embryo#inventory' referenced from: unusual_prehistory:brontoscorpio_embryo#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/brontoscorpio_embryo.json
+[05Dec2026 03:46:45.732] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:thylacine_embryo#inventory' referenced from: unusual_prehistory:thylacine_embryo#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/thylacine_embryo.json
+[05Dec2026 03:46:45.732] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:woolly_mammoth_spawn_egg#inventory' referenced from: unusual_prehistory:woolly_mammoth_spawn_egg#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/woolly_mammoth_spawn_egg.json
+[05Dec2026 03:46:45.732] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:ichthyosaurus_spawn_egg#inventory' referenced from: unusual_prehistory:ichthyosaurus_spawn_egg#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/ichthyosaurus_spawn_egg.json
+[05Dec2026 03:46:45.732] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:molar_fossil#inventory' referenced from: unusual_prehistory:molar_fossil#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/molar_fossil.json
+[05Dec2026 03:46:45.732] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:fish_reptile_fossil#inventory' referenced from: unusual_prehistory:fish_reptile_fossil#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/fish_reptile_fossil.json
+[05Dec2026 03:46:45.732] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:woolly_mammoth_embryo#inventory' referenced from: unusual_prehistory:woolly_mammoth_embryo#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/woolly_mammoth_embryo.json
+[05Dec2026 03:46:45.732] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:ichthyosaurus_embryo#inventory' referenced from: unusual_prehistory:ichthyosaurus_embryo#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/ichthyosaurus_embryo.json
+[05Dec2026 03:46:45.732] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:cotylorhynchus_spawn_egg#inventory' referenced from: unusual_prehistory:cotylorhynchus_spawn_egg#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/cotylorhynchus_spawn_egg.json
+[05Dec2026 03:46:45.732] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:henodus_spawn_egg#inventory' referenced from: unusual_prehistory:henodus_spawn_egg#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/henodus_spawn_egg.json
+[05Dec2026 03:46:45.733] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:pachyrhinosaurus_egg#inventory' referenced from: unusual_prehistory:pachyrhinosaurus_egg#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/pachyrhinosaurus_egg.json
+[05Dec2026 03:46:45.733] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:ammonite_eggs#inventory' referenced from: unusual_prehistory:ammonite_eggs#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/ammonite_eggs.json
+[05Dec2026 03:46:45.733] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:cameroceras_eggs#inventory' referenced from: unusual_prehistory:cameroceras_eggs#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/cameroceras_eggs.json
+[05Dec2026 03:46:45.733] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:giant_campanile_eggs#inventory' referenced from: unusual_prehistory:giant_campanile_eggs#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/giant_campanile_eggs.json
+[05Dec2026 03:46:45.733] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:arthropleura_eggs#inventory' referenced from: unusual_prehistory:arthropleura_eggs#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/arthropleura_eggs.json
+[05Dec2026 03:46:45.734] [Worker-ResourceReload-7/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'unusual_prehistory:rhizodus_roe#inventory' referenced from: unusual_prehistory:rhizodus_roe#inventory: java.io.FileNotFoundException: unusual_prehistory:models/item/rhizodus_roe.json
+[05Dec2026 03:46:45.735] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Found status: UP_TO_DATE Current: 47.4.28 Target: null
+[05Dec2026 03:46:46.646] [Render thread/INFO] [com.barlinc.unusual_prehistory.UnusualPrehistory2/]: Validated 39 custom entity pose names.
+[05Dec2026 03:46:46.790] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:item.goat_horn.play
+[05Dec2026 03:46:46.790] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[05Dec2026 03:46:46.791] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:pachyrhinosaurus_hurt
+[05Dec2026 03:46:46.791] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:pachyrhinosaurus_death
+[05Dec2026 03:46:46.791] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:pachyrhinosaurus_idle
+[05Dec2026 03:46:46.791] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:pachyrhinosaurus_step
+[05Dec2026 03:46:46.791] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:pachyrhinosaurus_attack
+[05Dec2026 03:46:46.792] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:pachyrhinosaurus_headbutt
+[05Dec2026 03:46:46.792] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:ammonite_block
+[05Dec2026 03:46:46.792] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:ammonite_death
+[05Dec2026 03:46:46.792] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:ammonite_flop
+[05Dec2026 03:46:46.792] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:ammonite_hurt
+[05Dec2026 03:46:46.792] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:ammonite_idle
+[05Dec2026 03:46:46.792] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:ammonite_swim
+[05Dec2026 03:46:46.792] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:tusoteuthis_death
+[05Dec2026 03:46:46.792] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:tusoteuthis_hurt
+[05Dec2026 03:46:46.792] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:tusoteuthis_idle
+[05Dec2026 03:46:46.792] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:giant_campanile_block
+[05Dec2026 03:46:46.792] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:giant_campanile_death
+[05Dec2026 03:46:46.792] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:giant_campanile_hurt
+[05Dec2026 03:46:46.792] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:giant_campanile_step
+[05Dec2026 03:46:46.792] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:cryptoclidus_hurt
+[05Dec2026 03:46:46.792] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:cryptoclidus_death
+[05Dec2026 03:46:46.792] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:cryptoclidus_idle
+[05Dec2026 03:46:46.792] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:cryptoclidus_attack
+[05Dec2026 03:46:46.792] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:cryptoclidus_step
+[05Dec2026 03:46:46.792] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:anurognathus_hurt
+[05Dec2026 03:46:46.792] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:anurognathus_death
+[05Dec2026 03:46:46.793] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:anurognathus_idle
+[05Dec2026 03:46:46.793] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:anurognathus_hiss
+[05Dec2026 03:46:46.793] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:arthropleura_hurt
+[05Dec2026 03:46:46.793] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:arthropleura_death
+[05Dec2026 03:46:46.793] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:arthropleura_idle
+[05Dec2026 03:46:46.793] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:arthropleura_step
+[05Dec2026 03:46:46.793] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:brontoscorpio_hurt
+[05Dec2026 03:46:46.793] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:brontoscorpio_death
+[05Dec2026 03:46:46.793] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:brontoscorpio_idle
+[05Dec2026 03:46:46.793] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:brontoscorpio_step
+[05Dec2026 03:46:46.793] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:rhizodus_hurt
+[05Dec2026 03:46:46.793] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:rhizodus_death
+[05Dec2026 03:46:46.793] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:rhizodus_step
+[05Dec2026 03:46:46.793] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:woolly_mammoth_hurt
+[05Dec2026 03:46:46.793] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:woolly_mammoth_death
+[05Dec2026 03:46:46.793] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:woolly_mammoth_idle
+[05Dec2026 03:46:46.793] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:woolly_mammoth_step
+[05Dec2026 03:46:46.793] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:ichthyosaurus_hurt
+[05Dec2026 03:46:46.793] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:ichthyosaurus_death
+[05Dec2026 03:46:46.793] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:ichthyosaurus_idle
+[05Dec2026 03:46:46.793] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:ichthyosaurus_flop
+[05Dec2026 03:46:46.794] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:ichthyosaurus_dash
+[05Dec2026 03:46:46.794] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: unusual_prehistory:ichthyosaurus_dash_ready
+[05Dec2026 03:46:46.843] [Render thread/INFO] [com.mojang.blaze3d.audio.Library/]: OpenAL initialized on device OpenAL Soft on Наушники (G435 Bluetooth Gaming Headset Stereo)
+[05Dec2026 03:46:46.843] [Render thread/INFO] [Sound Physics - General/]: Initializing Sound Physics
+[05Dec2026 03:46:46.843] [Render thread/INFO] [Sound Physics - General/]: EFX Extension recognized
+[05Dec2026 03:46:46.843] [Render thread/INFO] [Sound Physics - General/]: Max auxiliary sends: 4
+[05Dec2026 03:46:46.847] [Render thread/INFO] [Sound Physics - General/]: Aux slot 1 created
+[05Dec2026 03:46:46.847] [Render thread/INFO] [Sound Physics - General/]: Aux slot 2 created
+[05Dec2026 03:46:46.847] [Render thread/INFO] [Sound Physics - General/]: Aux slot 3 created
+[05Dec2026 03:46:46.847] [Render thread/INFO] [Sound Physics - General/]: Aux slot 4 created
+[05Dec2026 03:46:46.855] [Render thread/INFO] [Sound Physics - General/]: EFX ready
+[05Dec2026 03:46:46.862] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Sound engine started
+[05Dec2026 03:46:47.051] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x4 minecraft:textures/atlas/blocks.png-atlas
+[05Dec2026 03:46:47.196] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
+[05Dec2026 03:46:47.199] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[05Dec2026 03:46:47.208] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[05Dec2026 03:46:47.216] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[05Dec2026 03:46:47.244] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x64x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[05Dec2026 03:46:47.246] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
+[05Dec2026 03:46:47.247] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[05Dec2026 03:46:47.250] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[05Dec2026 03:46:47.447] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[05Dec2026 03:46:47.539] [Render thread/INFO] [BetterClouds/]: [BetterClouds] Reloading cloud renderer...
+[05Dec2026 03:46:47.564] [Render thread/INFO] [BetterClouds/]: [BetterClouds] Framebuffer complete. useStencilTextureFallback=false, useDepthWriteFallback=false
+[05Dec2026 03:46:47.565] [Render thread/INFO] [BetterClouds/]: [BetterClouds] Cloud renderer initialized
+[05Dec2026 03:46:47.565] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
+[05Dec2026 03:46:47.578] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x0 minecraft:textures/atlas/paintings.png-atlas
+[05Dec2026 03:46:47.580] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x128x0 minecraft:textures/atlas/mob_effects.png-atlas
+[05Dec2026 03:46:47.585] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader preloaded 179 jsons
+[05Dec2026 03:46:47.589] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 jei:textures/atlas/gui.png-atlas
+[05Dec2026 03:46:47.858] [Realms Notification Availability checker #1/INFO] [com.mojang.realmsclient.client.RealmsClient/]: Could not authorize you against Realms server: java.lang.NullPointerException
+[05Dec2026 03:46:50.898] [Render thread/WARN] [ModernFix/]: Game took 19.937 seconds to start
+[05Dec2026 03:46:55.778] [Render thread/WARN] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: unusual_prehistory:fossilized_bone_row Expected: 1559 Got: 1256
+[05Dec2026 03:46:55.778] [Render thread/WARN] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: unusual_prehistory:petrified_bush Expected: 1560 Got: 1257
+[05Dec2026 03:46:55.778] [Render thread/WARN] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: unusual_prehistory:petrified_log Expected: 1561 Got: 1258
+[05Dec2026 03:46:55.778] [Render thread/WARN] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: unusual_prehistory:petrified_wood Expected: 1562 Got: 1259
+[05Dec2026 03:46:55.778] [Render thread/WARN] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: unusual_prehistory:polished_petrified_wood Expected: 1563 Got: 1260
+[05Dec2026 03:46:55.778] [Render thread/WARN] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: unusual_prehistory:polished_petrified_wood_stairs Expected: 1564 Got: 1261
+[05Dec2026 03:46:55.778] [Render thread/WARN] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: unusual_prehistory:polished_petrified_wood_slab Expected: 1565 Got: 1262
+[05Dec2026 03:46:55.778] [Render thread/WARN] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: unusual_prehistory:polished_petrified_wood_pressure_plate Expected: 1566 Got: 1263
+[05Dec2026 03:46:55.778] [Render thread/WARN] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: unusual_prehistory:polished_petrified_wood_button Expected: 1567 Got: 1264
+[05Dec2026 03:46:55.778] [Render thread/WARN] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: unusual_prehistory:asphalt Expected: 1568 Got: 1265
+[05Dec2026 03:46:55.778] [Render thread/WARN] [net.minecraftforge.registries.ForgeRegistry/REGISTRIES]: Registry minecraft:item: Object did not get ID it asked for. Name: unusual_prehistory:onchopristis_sac Expected: 1569 Got: 1266
+[05Dec2026 03:46:56.631] [Render thread/INFO] [com.sk89q.worldedit.extension.platform.PlatformCommandManager/]: Registering commands with com.sk89q.worldedit.forge.ForgePlatform
+[05Dec2026 03:46:56.693] [Worker-ResourceReload-5/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag average_prehistory:tyrannosaurus_cant_pick_up as it is missing following references: average_prehistory:triceratops (from Unusual-Prehistory-2-1.20.1-1.4.3 (1).jar)
+[05Dec2026 03:46:56.694] [Worker-ResourceReload-5/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag unusual_prehistory:mesozoic_mobs as it is missing following references: unusual_prehistory:antarctopelta (from Unusual-Prehistory-2-1.20.1-1.4.3 (1).jar)
+[05Dec2026 03:46:56.739] [Worker-ResourceReload-6/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag unusual_prehistory:mesozoic_eggs as it is missing following references: unusual_prehistory:henodus_eggs (from Unusual-Prehistory-2-1.20.1-1.4.3 (1).jar)
+[05Dec2026 03:46:56.739] [Worker-ResourceReload-6/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag unusual_prehistory:eggs as it is missing following references: #unusual_prehistory:mesozoic_eggs (from Unusual-Prehistory-2-1.20.1-1.4.3 (1).jar)
+[05Dec2026 03:46:56.740] [Worker-ResourceReload-6/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag unusual_prehistory:diet/herbivore as it is missing following references: #c:foods/vegetable (from Unusual-Prehistory-2-1.20.1-1.4.3 (1).jar), 
+	#unusual_prehistory:plants (from Unusual-Prehistory-2-1.20.1-1.4.3 (1).jar), 
+	#unusual_prehistory:aquatic_plants (from Unusual-Prehistory-2-1.20.1-1.4.3 (1).jar)
+[05Dec2026 03:46:56.741] [Worker-ResourceReload-6/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag unusual_prehistory:diet/piscivore as it is missing following references: #c:foods/raw_fish (from Unusual-Prehistory-2-1.20.1-1.4.3 (1).jar), 
+	#c:foods/cooked_fish (from Unusual-Prehistory-2-1.20.1-1.4.3 (1).jar)
+[05Dec2026 03:46:56.742] [Worker-ResourceReload-6/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag unusual_prehistory:mesozoic_fossils as it is missing following references: unusual_prehistory:henodus_fossil (from Unusual-Prehistory-2-1.20.1-1.4.3 (1).jar)
+[05Dec2026 03:46:56.742] [Worker-ResourceReload-6/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag unusual_prehistory:mob_fossils as it is missing following references: #unusual_prehistory:mesozoic_fossils (from Unusual-Prehistory-2-1.20.1-1.4.3 (1).jar)
+[05Dec2026 03:46:56.742] [Worker-ResourceReload-6/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag unusual_prehistory:fossils as it is missing following references: #unusual_prehistory:mob_fossils (from Unusual-Prehistory-2-1.20.1-1.4.3 (1).jar)
+[05Dec2026 03:46:56.742] [Worker-ResourceReload-6/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag unusual_prehistory:diet/frugivore as it is missing following references: #c:foods/fruit (from Unusual-Prehistory-2-1.20.1-1.4.3 (1).jar), 
+	#c:foods/berry (from Unusual-Prehistory-2-1.20.1-1.4.3 (1).jar)
+[05Dec2026 03:46:56.743] [Worker-ResourceReload-6/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag unusual_prehistory:diet/carnivore as it is missing following references: #c:foods/raw_meat (from Unusual-Prehistory-2-1.20.1-1.4.3 (1).jar), 
+	#c:foods/cooked_meat (from Unusual-Prehistory-2-1.20.1-1.4.3 (1).jar)
+[05Dec2026 03:46:56.743] [Worker-ResourceReload-6/ERROR] [net.minecraft.tags.TagLoader/]: Couldn't load tag unusual_prehistory:tempts_concavenator as it is missing following references: #unusual_prehistory:diet/carnivore (from Unusual-Prehistory-2-1.20.1-1.4.3 (1).jar)
+[05Dec2026 03:46:57.061] [Render thread/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe unusual_prehistory:transmogrification/anurognathus_egg: com.google.gson.JsonSyntaxException: Missing item, expected to find a string
+[05Dec2026 03:46:57.125] [Render thread/ERROR] [net.minecraft.world.item.crafting.RecipeManager/]: Parsing error loading recipe unusual_prehistory:transmogrification/hesperornis_egg: com.google.gson.JsonSyntaxException: Missing item, expected to find a string
+[05Dec2026 03:46:57.130] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 8 recipes
+[05Dec2026 03:46:57.169] [Render thread/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement unusual_prehistory:revive_anurognathus: Unsupported icon type, currently only items are supported (add 'item' key)
+[05Dec2026 03:46:57.177] [Render thread/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement unusual_prehistory:recipes/transmogrification/anurognathus_egg: Expected items to be a JsonArray, was "unu...il"
+[05Dec2026 03:46:57.184] [Render thread/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement unusual_prehistory:recipes/transmogrification/hesperornis_egg: Expected items to be a JsonArray, was "unu...il"
+[05Dec2026 03:46:57.187] [Render thread/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement unusual_prehistory:obtain_concavenator_egg: Expected items to be a JsonArray, was "unu...gg"
+[05Dec2026 03:46:57.199] [Render thread/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement unusual_prehistory:obtain_anurognathus_egg: Expected items to be a JsonArray, was "unu...gg"
+[05Dec2026 03:46:57.207] [Render thread/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement unusual_prehistory:obtain_leedsichthys_roe: Expected items to be a JsonArray, was "unu...oe"
+[05Dec2026 03:46:57.215] [Render thread/ERROR] [net.minecraft.server.ServerAdvancementManager/]: Parsing error loading custom advancement unusual_prehistory:obtain_therizinosaurus_egg: Expected items to be a JsonArray, was "unu...gg"
+[05Dec2026 03:46:57.237] [Render thread/ERROR] [net.minecraft.advancements.AdvancementList/]: Couldn't load advancement unusual_prehistory:revive_therizinosaurus: Task Advancement{parentId=unusual_prehistory:obtain_therizinosaurus_egg, display=net.minecraft.advancements.DisplayInfo@649ddfe6, rewards=AdvancementRewards{experience=5, loot=[], recipes=[], function=net.minecraft.commands.CommandFunction$CacheableFunction@5962c1b8}, criteria={revive_therizinosaurus=net.minecraft.advancements.Criterion@187c011d}, requirements=[[revive_therizinosaurus]], sends_telemetry_event=true}
+[05Dec2026 03:46:57.237] [Render thread/ERROR] [net.minecraft.advancements.AdvancementList/]: Couldn't load advancement unusual_prehistory:revive_leedsichthys: Task Advancement{parentId=unusual_prehistory:obtain_leedsichthys_roe, display=net.minecraft.advancements.DisplayInfo@24c00206, rewards=AdvancementRewards{experience=5, loot=[], recipes=[], function=net.minecraft.commands.CommandFunction$CacheableFunction@5962c1b8}, criteria={revive_leedsichthys=net.minecraft.advancements.Criterion@70fda9bf}, requirements=[[revive_leedsichthys]], sends_telemetry_event=true}
+[05Dec2026 03:46:57.237] [Render thread/ERROR] [net.minecraft.advancements.AdvancementList/]: Couldn't load advancement unusual_prehistory:revive_concavenator: Task Advancement{parentId=unusual_prehistory:obtain_concavenator_egg, display=net.minecraft.advancements.DisplayInfo@3e26080c, rewards=AdvancementRewards{experience=5, loot=[], recipes=[], function=net.minecraft.commands.CommandFunction$CacheableFunction@5962c1b8}, criteria={revive_concavenator=net.minecraft.advancements.Criterion@238bee26}, requirements=[[revive_concavenator]], sends_telemetry_event=true}
+[05Dec2026 03:46:57.237] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 1472 advancements
+[05Dec2026 03:46:57.244] [Render thread/INFO] [io.redspace.simpleblood.IronsSimpleBloodMod/]: Loaded 8 blood type(s)
+[05Dec2026 03:46:57.267] [Render thread/WARN] [ModernFix/]: Initial datapack load took 1.440 s
+[05Dec2026 03:46:57.394] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Starting integrated minecraft server version 1.20.1
+[05Dec2026 03:46:57.394] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[05Dec2026 03:46:57.727] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[05Dec2026 03:46:58.165] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[05Dec2026 03:46:58.259] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 34%
+[05Dec2026 03:46:58.312] [Server thread/INFO] [net.minecraftforge.server.permission.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
+[05Dec2026 03:46:58.314] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 570 ms
+[05Dec2026 03:46:58.344] [Server thread/INFO] [ModernFix/]: Instantiating Mojang DFU
+[05Dec2026 03:46:58.798] [Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 188 Datafixer optimizations took 100 milliseconds
+[05Dec2026 03:46:59.523] [Server thread/INFO] [patchouli/]: Sending reload packet to clients
+[05Dec2026 03:46:59.642] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing view distance to 12, from 10
+[05Dec2026 03:46:59.644] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing simulation distance to 12, from 0
+[05Dec2026 03:46:59.751] [Render thread/WARN] [io.netty.util.internal.SystemPropertyUtil/]: Unable to parse the boolean system property 'java.net.preferIPv6Addresses':system - using the default value: false
+[05Dec2026 03:47:00.073] [Netty Local Client IO #0/INFO] [net.minecraftforge.network.NetworkHooks/]: Connected to a modded server.
+[05Dec2026 03:47:00.162] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Morplin[local:E:7e2924d4] logged in with entity id 1 at (-4.482135504964233, -60.0, 7.076833046701321)
+[05Dec2026 03:47:00.179] [Server thread/INFO] [ModernFix/]: Using enhanced recipe sync for player Morplin
+[05Dec2026 03:47:00.209] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Morplin joined the game
+[05Dec2026 03:47:00.258] [Render thread/WARN] [mixin/]: Error loading class: net/fabricmc/fabric/api/blockview/v2/FabricBlockView (java.lang.ClassNotFoundException: net.fabricmc.fabric.api.blockview.v2.FabricBlockView)
+[05Dec2026 03:47:00.260] [Render thread/WARN] [mixin/]: Error loading class: net/fabricmc/fabric/api/rendering/data/v1/RenderAttachedBlockView (java.lang.ClassNotFoundException: net.fabricmc.fabric.api.rendering.data.v1.RenderAttachedBlockView)
+[05Dec2026 03:47:00.297] [Render thread/INFO] [ChunkBuilder/]: Started 6 worker threads
+[05Dec2026 03:47:00.371] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/zhangsolva_bloom
+[05Dec2026 03:47:00.371] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/kentrosaurus_egg
+[05Dec2026 03:47:00.371] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/hynerpeton_eggs
+[05Dec2026 03:47:00.371] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/dryophyllum_sapling
+[05Dec2026 03:47:00.373] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/guangdedendron
+[05Dec2026 03:47:00.373] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/tyrannosaurus_egg
+[05Dec2026 03:47:00.373] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/brachiosaurus_egg
+[05Dec2026 03:47:00.374] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/aegirocassis_eggs
+[05Dec2026 03:47:00.374] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/lepidodendron_cone
+[05Dec2026 03:47:00.374] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/onchopristis_sac
+[05Dec2026 03:47:00.374] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/praepusa_embryo
+[05Dec2026 03:47:00.374] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/metasequoia_sapling
+[05Dec2026 03:47:00.375] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/therizinosaurus_egg
+[05Dec2026 03:47:00.375] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/cycad_seedling
+[05Dec2026 03:47:00.375] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/lobe_finned_fish_roe
+[05Dec2026 03:47:00.375] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/delitzschala_stalk
+[05Dec2026 03:47:00.375] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/lorrainosaurus_embryo
+[05Dec2026 03:47:00.375] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/aethophyllum
+[05Dec2026 03:47:00.375] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/concavenator_egg
+[05Dec2026 03:47:00.375] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/hibbertopterus_eggs
+[05Dec2026 03:47:00.375] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/metriorhynchus_embryo
+[05Dec2026 03:47:00.375] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/megalania_egg
+[05Dec2026 03:47:00.376] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/leefructus
+[05Dec2026 03:47:00.376] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/dunkleosteus_sac
+[05Dec2026 03:47:00.376] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/tartuosteus_roe
+[05Dec2026 03:47:00.376] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/pachycephalosaurus_egg
+[05Dec2026 03:47:00.376] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/leptictidium_embryo
+[05Dec2026 03:47:00.376] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/nihohae_embryo
+[05Dec2026 03:47:00.376] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/tempskya
+[05Dec2026 03:47:00.377] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/rhynia
+[05Dec2026 03:47:00.377] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/pterodactylus_egg
+[05Dec2026 03:47:00.377] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/carnotaurus_egg
+[05Dec2026 03:47:00.377] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/kimmeridgebrachypteraeschnidium_eggs
+[05Dec2026 03:47:00.378] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/ulughbegsaurus_egg
+[05Dec2026 03:47:00.378] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/psilopterus_egg
+[05Dec2026 03:47:00.378] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/bennettitales
+[05Dec2026 03:47:00.378] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/brachyphyllum
+[05Dec2026 03:47:00.378] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/stethacanthus_sac
+[05Dec2026 03:47:00.378] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/coelacanthus_roe
+[05Dec2026 03:47:00.379] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/telecrex_egg
+[05Dec2026 03:47:00.379] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/lystrosaurus_egg
+[05Dec2026 03:47:00.379] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/jawless_fish_roe
+[05Dec2026 03:47:00.380] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/prototaxites_cluster
+[05Dec2026 03:47:00.380] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/talpanas_egg
+[05Dec2026 03:47:00.380] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/cooksonia
+[05Dec2026 03:47:00.380] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/mosasaurus_embryo
+[05Dec2026 03:47:00.380] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/raiguenrayun
+[05Dec2026 03:47:00.381] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/quillwort
+[05Dec2026 03:47:00.381] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/dromaeosaurus_egg
+[05Dec2026 03:47:00.381] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/kaprosuchus_egg
+[05Dec2026 03:47:00.381] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/majungasaurus_egg
+[05Dec2026 03:47:00.381] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/ginkgo_sapling
+[05Dec2026 03:47:00.381] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/diplocaulus_eggs
+[05Dec2026 03:47:00.381] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/desmatosuchus_egg
+[05Dec2026 03:47:00.382] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/leedsichthys_roe
+[05Dec2026 03:47:00.382] [Render thread/WARN] [net.minecraft.client.ClientRecipeBook/]: Unknown recipe category: unusual_prehistory:transmogrification/unusual_prehistory:transmogrification/calamophyton
+[05Dec2026 03:47:00.387] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Starting JEI...
+[05Dec2026 03:47:00.387] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Configuring JEI...
+[05Dec2026 03:47:00.389] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Configuring JEI took 1.236 milliseconds
+[05Dec2026 03:47:00.400] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering item subtypes...
+[05Dec2026 03:47:00.405] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering item subtypes took 5.161 milliseconds
+[05Dec2026 03:47:00.406] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering fluid subtypes...
+[05Dec2026 03:47:00.406] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering fluid subtypes took 360.2 microseconds
+[05Dec2026 03:47:00.409] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering ingredients...
+[05Dec2026 03:47:00.509] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering ingredients: jei:minecraft took 100.4 milliseconds
+[05Dec2026 03:47:00.509] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering ingredients took 101.1 milliseconds
+[05Dec2026 03:47:00.510] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering extra ingredients...
+[05Dec2026 03:47:00.510] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering extra ingredients took 531.0 microseconds
+[05Dec2026 03:47:00.511] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering search ingredient aliases...
+[05Dec2026 03:47:00.511] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering search ingredient aliases took 408.9 microseconds
+[05Dec2026 03:47:00.524] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering Mod Info...
+[05Dec2026 03:47:00.525] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering Mod Info took 472.9 microseconds
+[05Dec2026 03:47:00.539] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering categories...
+[05Dec2026 03:47:00.559] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering categories: jei:minecraft took 19.06 milliseconds
+[05Dec2026 03:47:00.567] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering categories took 27.52 milliseconds
+[05Dec2026 03:47:00.568] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering vanilla category extensions...
+[05Dec2026 03:47:00.573] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering vanilla category extensions took 4.710 milliseconds
+[05Dec2026 03:47:00.575] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipe catalysts...
+[05Dec2026 03:47:00.579] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipe catalysts took 3.824 milliseconds
+[05Dec2026 03:47:00.580] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Building recipe registry...
+[05Dec2026 03:47:00.602] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Building recipe registry took 22.66 milliseconds
+[05Dec2026 03:47:00.604] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering advanced plugins...
+[05Dec2026 03:47:00.607] [Render thread/INFO] [mezz.jei.library.load.registration.AdvancedRegistration/]: Added typed recipe manager plugin: class mezz.jei.library.plugins.vanilla.crafting.FireworkStarRecipeManagerPlugin
+[05Dec2026 03:47:00.608] [Render thread/INFO] [mezz.jei.library.load.registration.AdvancedRegistration/]: Added typed recipe manager plugin: class mezz.jei.library.plugins.vanilla.crafting.FireworkRocketRecipeManagerPlugin
+[05Dec2026 03:47:00.608] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering advanced plugins took 4.515 milliseconds
+[05Dec2026 03:47:00.610] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipes...
+[05Dec2026 03:47:01.077] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering recipes: jei:minecraft took 466.4 milliseconds
+[05Dec2026 03:47:01.111] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering recipes: jei:internal took 33.43 milliseconds
+[05Dec2026 03:47:01.111] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipes took 501.7 milliseconds
+[05Dec2026 03:47:01.120] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipes transfer handlers...
+[05Dec2026 03:47:01.124] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering recipes transfer handlers took 3.540 milliseconds
+[05Dec2026 03:47:01.124] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Building runtime...
+[05Dec2026 03:47:01.128] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering gui handlers...
+[05Dec2026 03:47:01.139] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering gui handlers took 10.29 milliseconds
+[05Dec2026 03:47:01.141] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering advanced search...
+[05Dec2026 03:47:01.142] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering advanced search took 407.8 microseconds
+[05Dec2026 03:47:01.146] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering Runtime...
+[05Dec2026 03:47:01.148] [Render thread/INFO] [mezz.jei.gui.startup.JeiGuiStarter/]: Starting JEI GUI
+[05Dec2026 03:47:01.150] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Building ingredient list...
+[05Dec2026 03:47:01.169] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Building ingredient list took 19.64 milliseconds
+[05Dec2026 03:47:01.169] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Building ingredient filter...
+[05Dec2026 03:47:01.578] [Render thread/INFO] [mezz.jei.gui.ingredients.IngredientFilter/]: Adding 1956 ingredients
+[05Dec2026 03:47:01.588] [Render thread/INFO] [mezz.jei.gui.ingredients.IngredientFilter/]: Added 1956 ingredients
+[05Dec2026 03:47:01.589] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Building ingredient filter took 419.4 milliseconds
+[05Dec2026 03:47:01.684] [Render thread/INFO] [mezz.jei.library.load.PluginCallerTimerRunnable/]: Registering Runtime: jei:forge_gui took 537.1 milliseconds
+[05Dec2026 03:47:01.684] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Registering Runtime took 537.8 milliseconds
+[05Dec2026 03:47:01.685] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Building runtime took 560.5 milliseconds
+[05Dec2026 03:47:01.685] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Sending Runtime...
+[05Dec2026 03:47:01.686] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Sending Runtime took 421.2 microseconds
+[05Dec2026 03:47:01.686] [Render thread/INFO] [mezz.jei.common.util.LoggedTimer/]: Starting JEI took 1.298 seconds
+[05Dec2026 03:47:01.807] [Render thread/INFO] [BetterClouds/]: [BetterClouds] Framebuffer complete. useStencilTextureFallback=false, useDepthWriteFallback=false
+[05Dec2026 03:47:01.937] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 56 advancements
+[05Dec2026 03:47:01.949] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 255.5 ?s
+[05Dec2026 03:47:01.953] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 473.3 ?s
+[05Dec2026 03:47:01.965] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 232.9 ?s
+[05Dec2026 03:47:01.992] [Render thread/WARN] [patchouli/]: Invalid extra recipe mapping: tag:unusual_prehistory:recipe_mappings/rhizodus to page 0 in entry unusual_prehistory:mobs/rhizodus: Empty entry or page out of bounds
+[05Dec2026 03:47:01.996] [Render thread/WARN] [patchouli/]: Invalid extra recipe mapping: tag:unusual_prehistory:recipe_mappings/ichthyosaurus to page 0 in entry unusual_prehistory:mobs/ichthyosaurus: Empty entry or page out of bounds
+[05Dec2026 03:47:02.007] [Render thread/WARN] [patchouli/]: Invalid extra recipe mapping: tag:unusual_prehistory:recipe_mappings/arthropleura to page 0 in entry unusual_prehistory:mobs/arthropleura: Empty entry or page out of bounds
+[05Dec2026 03:47:02.012] [Render thread/WARN] [patchouli/]: Invalid extra recipe mapping: tag:unusual_prehistory:recipe_mappings/giant_campanile to page 0 in entry unusual_prehistory:mobs/giant_campanile: Empty entry or page out of bounds
+[05Dec2026 03:47:02.017] [Render thread/WARN] [patchouli/]: Invalid extra recipe mapping: tag:unusual_prehistory:recipe_mappings/cryptoclidus to page 0 in entry unusual_prehistory:mobs/cryptoclidus: Empty entry or page out of bounds
+[05Dec2026 03:47:02.019] [Render thread/WARN] [patchouli/]: Invalid extra recipe mapping: tag:unusual_prehistory:recipe_mappings/thylacine to page 0 in entry unusual_prehistory:mobs/thylacine: Empty entry or page out of bounds
+[05Dec2026 03:47:02.020] [Render thread/ERROR] [patchouli/]: Error loading and compiling book unusual_prehistory:paleopedia, using empty contents
+java.lang.RuntimeException: Error building entry unusual_prehistory:mobs/leedsichthys of book unusual_prehistory:paleopedia
+	at vazkii.patchouli.client.book.BookContentsBuilder.lambda$build$2(BookContentsBuilder.java:97) ~[Patchouli-1.20.1-85-FORGE.jar%23180!/:1.20.1-85-FORGE]
+	at java.util.HashMap$Values.forEach(HashMap.java:1065) ~[?:?]
+	at vazkii.patchouli.client.book.BookContentsBuilder.build(BookContentsBuilder.java:93) ~[Patchouli-1.20.1-85-FORGE.jar%23180!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.BookContentsBuilder.loadAndBuildFor(BookContentsBuilder.java:73) ~[Patchouli-1.20.1-85-FORGE.jar%23180!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.common.book.Book.reloadContents(Book.java:194) ~[Patchouli-1.20.1-85-FORGE.jar%23180!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.common.book.BookRegistry.reloadContents(BookRegistry.java:99) ~[Patchouli-1.20.1-85-FORGE.jar%23180!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.ClientBookRegistry.reload(ClientBookRegistry.java:64) ~[Patchouli-1.20.1-85-FORGE.jar%23180!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.base.ClientAdvancements.onClientPacket(ClientAdvancements.java:34) ~[Patchouli-1.20.1-85-FORGE.jar%23180!/:1.20.1-85-FORGE]
+	at net.minecraft.client.multiplayer.ClientAdvancements.handler$zzf000$patchouli_onSync(ClientAdvancements.java:1017) ~[client-1.20.1-20230612.114412-srg.jar%23187!/:?]
+	at net.minecraft.client.multiplayer.ClientAdvancements.m_104399_(ClientAdvancements.java:67) ~[client-1.20.1-20230612.114412-srg.jar%23187!/:?]
+	at net.minecraft.client.multiplayer.ClientPacketListener.m_5498_(ClientPacketListener.java:1316) ~[client-1.20.1-20230612.114412-srg.jar%23187!/:?]
+	at net.minecraft.network.protocol.game.ClientboundUpdateAdvancementsPacket.m_5797_(ClientboundUpdateAdvancementsPacket.java:51) ~[client-1.20.1-20230612.114412-srg.jar%23187!/:?]
+	at net.minecraft.network.protocol.game.ClientboundUpdateAdvancementsPacket.m_5797_(ClientboundUpdateAdvancementsPacket.java:16) ~[client-1.20.1-20230612.114412-srg.jar%23187!/:?]
+	at net.minecraft.network.protocol.PacketUtils.m_263899_(PacketUtils.java:22) ~[client-1.20.1-20230612.114412-srg.jar%23187!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_6367_(BlockableEventLoop.java:156) ~[client-1.20.1-20230612.114412-srg.jar%23187!/:?]
+	at net.minecraft.util.thread.ReentrantBlockableEventLoop.m_6367_(ReentrantBlockableEventLoop.java:23) ~[client-1.20.1-20230612.114412-srg.jar%23187!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_7245_(BlockableEventLoop.java:130) ~[client-1.20.1-20230612.114412-srg.jar%23187!/:?]
+	at net.minecraft.util.thread.BlockableEventLoop.m_18699_(BlockableEventLoop.java:115) ~[client-1.20.1-20230612.114412-srg.jar%23187!/:?]
+	at net.minecraft.client.Minecraft.m_91383_(Minecraft.java:1106) ~[client-1.20.1-20230612.114412-srg.jar%23187!/:?]
+	at net.minecraft.client.Minecraft.m_91374_(Minecraft.java:718) ~[client-1.20.1-20230612.114412-srg.jar%23187!/:?]
+	at net.minecraft.client.main.Main.main(Main.java:218) ~[minecraft-1.20.1-client.jar:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:569) ~[?:?]
+	at net.minecraftforge.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:111) ~[fmlloader-1.20.1-47.4.28.jar:?]
+	at net.minecraftforge.fml.loading.targets.CommonLaunchHandler.clientService(CommonLaunchHandler.java:99) ~[fmlloader-1.20.1-47.4.28.jar:?]
+	at net.minecraftforge.fml.loading.targets.CommonClientLaunchHandler.lambda$makeService$0(CommonClientLaunchHandler.java:25) ~[fmlloader-1.20.1-47.4.28.jar:?]
+	at cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.Launcher.run(Launcher.java:108) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.Launcher.main(Launcher.java:78) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) ~[modlauncher-10.0.9.jar:?]
+	at cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:141) ~[bootstraplauncher-1.1.2.jar:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:569) ~[?:?]
+	at io.github.zekerzhayard.forgewrapper.installer.Main.main(Main.java:67) ~[?:?]
+	at org.prismlauncher.launcher.impl.StandardLauncher.launch(StandardLauncher.java:115) ~[?:?]
+	at org.prismlauncher.EntryPoint.listen(EntryPoint.java:129) ~[?:?]
+	at org.prismlauncher.EntryPoint.main(EntryPoint.java:70) ~[?:?]
+Caused by: java.lang.RuntimeException: Error while building entry unusual_prehistory:mobs/leedsichthys page 1 of book unusual_prehistory:paleopedia
+	at vazkii.patchouli.client.book.BookEntry.build(BookEntry.java:242) ~[Patchouli-1.20.1-85-FORGE.jar%23180!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.BookContentsBuilder.lambda$build$2(BookContentsBuilder.java:95) ~[Patchouli-1.20.1-85-FORGE.jar%23180!/:1.20.1-85-FORGE]
+	... 43 more
+Caused by: java.lang.RuntimeException: Malformed item ID 
+	at vazkii.patchouli.common.util.ItemStackUtil.parseItemStackString(ItemStackUtil.java:53) ~[Patchouli-1.20.1-85-FORGE.jar%23180!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.common.util.ItemStackUtil.loadStackFromString(ItemStackUtil.java:89) ~[Patchouli-1.20.1-85-FORGE.jar%23180!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.common.util.ItemStackUtil.loadStackListFromString(ItemStackUtil.java:104) ~[Patchouli-1.20.1-85-FORGE.jar%23180!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.template.variable.ItemStackArrayVariableSerializer.fromNonArray(ItemStackArrayVariableSerializer.java:37) ~[Patchouli-1.20.1-85-FORGE.jar%23180!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.template.variable.ItemStackArrayVariableSerializer.fromJson(ItemStackArrayVariableSerializer.java:29) ~[Patchouli-1.20.1-85-FORGE.jar%23180!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.template.variable.ItemStackArrayVariableSerializer.fromJson(ItemStackArrayVariableSerializer.java:14) ~[Patchouli-1.20.1-85-FORGE.jar%23180!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.template.variable.Variable.as(Variable.java:31) ~[Patchouli-1.20.1-85-FORGE.jar%23180!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.template.component.ComponentItemStack.onVariablesAvailable(ComponentItemStack.java:38) ~[Patchouli-1.20.1-85-FORGE.jar%23180!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.template.VariableAssigner.assignVariableHolders(VariableAssigner.java:49) ~[Patchouli-1.20.1-85-FORGE.jar%23180!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.template.TemplateComponent.compile(TemplateComponent.java:52) ~[Patchouli-1.20.1-85-FORGE.jar%23180!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.template.BookTemplate.compile(BookTemplate.java:115) ~[Patchouli-1.20.1-85-FORGE.jar%23180!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.template.BookTemplate.compile(BookTemplate.java:110) ~[Patchouli-1.20.1-85-FORGE.jar%23180!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.page.PageTemplate.build(PageTemplate.java:29) ~[Patchouli-1.20.1-85-FORGE.jar%23180!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.BookEntry.build(BookEntry.java:238) ~[Patchouli-1.20.1-85-FORGE.jar%23180!/:1.20.1-85-FORGE]
+	at vazkii.patchouli.client.book.BookContentsBuilder.lambda$build$2(BookContentsBuilder.java:95) ~[Patchouli-1.20.1-85-FORGE.jar%23180!/:1.20.1-85-FORGE]
+	... 43 more
+[05Dec2026 03:47:02.023] [Render thread/INFO] [ModernFix/]: Cleared 0 unneeded book NBT tags
+[05Dec2026 03:47:02.098] [Render thread/WARN] [ModernFix/]: Time from main menu to in-game was 4.8291135 seconds
+[05Dec2026 03:47:02.098] [Render thread/WARN] [ModernFix/]: Total time to load game and open world was 24.766113 seconds
+[05Dec2026 03:47:37.964] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: shown
+[05Dec2026 03:47:38.193] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: hidden
+[05Dec2026 03:48:24.445] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: shown
+[05Dec2026 03:48:34.415] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: hidden
+[05Dec2026 03:48:34.481] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 57 advancements
+[05Dec2026 03:48:43.927] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Morplin: Set own game mode to Survival Mode]
+[05Dec2026 03:48:43.931] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Set own game mode to Survival Mode
+[05Dec2026 03:49:16.176] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Morplin: Set own game mode to Creative Mode]
+[05Dec2026 03:49:16.179] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Set own game mode to Creative Mode
+[05Dec2026 03:49:36.579] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:49:53.886] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:50:09.984] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:50:19.928] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:50:27.394] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: shown
+[05Dec2026 03:50:27.663] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: hidden
+[05Dec2026 03:50:31.334] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:50:36.683] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:50:39.829] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:50:42.833] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:50:57.131] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:51:05.880] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:51:07.175] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Tyrannosaurus fell out of the world
+[05Dec2026 03:51:21.529] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:51:39.880] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:51:54.478] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:52:20.183] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:52:40.181] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:52:53.635] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:53:20.182] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:53:29.534] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:53:34.250] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: shown
+[05Dec2026 03:53:37.130] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: hidden
+[05Dec2026 03:53:46.330] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:53:48.288] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: shown
+[05Dec2026 03:53:48.595] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: hidden
+[05Dec2026 03:53:50.241] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: shown
+[05Dec2026 03:53:50.474] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: hidden
+[05Dec2026 03:53:50.923] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
+[05Dec2026 03:53:50.937] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[05Dec2026 03:53:50.942] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[05Dec2026 03:53:50.943] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[05Dec2026 03:53:51.473] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
+[05Dec2026 03:53:51.486] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[05Dec2026 03:53:51.488] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[05Dec2026 03:53:51.489] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[05Dec2026 03:53:53.218] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: shown
+[05Dec2026 03:53:54.315] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:53:57.212] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: hidden
+[05Dec2026 03:54:03.718] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:54:10.116] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:54:42.916] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:54:48.217] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:54:55.366] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:54:58.881] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Unable to play empty soundEvent: unusual_prehistory:cotylorhynchus_step
+[05Dec2026 03:55:08.013] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:55:28.466] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:56:00.717] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:56:20.012] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:56:21.604] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: shown
+[05Dec2026 03:56:23.211] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: hidden
+[05Dec2026 03:56:34.837] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: shown
+[05Dec2026 03:56:35.722] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: hidden
+[05Dec2026 03:56:42.393] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: shown
+[05Dec2026 03:56:53.449] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Morplin: Teleported Tyrannosaurus to Morplin]
+[05Dec2026 03:56:53.451] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Teleported Tyrannosaurus to Morplin
+[05Dec2026 03:57:01.809] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: hidden
+[05Dec2026 03:57:07.218] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:57:08.356] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: shown
+[05Dec2026 03:57:09.237] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: hidden
+[05Dec2026 03:57:20.578] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 71 advancements
+[05Dec2026 03:57:21.450] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First position set to (24, -60, 24).
+[05Dec2026 03:57:24.562] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Second position set to (-8, -60, 24) (33).
+[05Dec2026 03:57:27.621] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Operation completed (33 blocks affected).
+[05Dec2026 03:57:30.915] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First position set to (-8, -59, 24) (2).
+[05Dec2026 03:57:34.114] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Second position set to (24, -60, 24) (66).
+[05Dec2026 03:57:40.462] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Operation completed (66 blocks affected).
+[05Dec2026 03:57:41.962] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First position set to (24, -59, 24) (2).
+[05Dec2026 03:57:46.965] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Second position set to (24, -61, -8) (99).
+[05Dec2026 03:57:47.608] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Operation completed (99 blocks affected).
+[05Dec2026 03:57:48.264] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First position set to (24, -59, -8) (3).
+[05Dec2026 03:57:50.416] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Second position set to (-8, -61, -8) (99).
+[05Dec2026 03:57:51.152] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Operation completed (99 blocks affected).
+[05Dec2026 03:57:53.265] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First position set to (-8, -59, -8) (3).
+[05Dec2026 03:57:55.766] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Second position set to (-8, -61, 24) (99).
+[05Dec2026 03:57:56.312] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Operation completed (99 blocks affected).
+[05Dec2026 03:58:22.069] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:58:27.419] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: shown
+[05Dec2026 03:58:28.403] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: hidden
+[05Dec2026 03:58:28.968] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] First entity set, hit another entity to set target
+[05Dec2026 03:58:38.167] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: shown
+[05Dec2026 03:58:39.094] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: hidden
+[05Dec2026 03:59:18.860] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: shown
+[05Dec2026 03:59:19.358] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: hidden
+[05Dec2026 03:59:47.409] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Morplin: Applied effect Strength to Morplin]
+[05Dec2026 03:59:47.415] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Applied effect Strength to Morplin
+[05Dec2026 04:00:06.553] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Morplin: Killed Tyrannosaurus]
+[05Dec2026 04:00:06.555] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Killed Tyrannosaurus
+[05Dec2026 04:00:10.458] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: shown
+[05Dec2026 04:00:10.918] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] [Debug]: Hitboxes: hidden
+[05Dec2026 04:00:14.423] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
+[05Dec2026 04:00:14.464] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[05Dec2026 04:00:14.467] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[05Dec2026 04:00:14.470] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[05Dec2026 04:00:15.473] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
+[05Dec2026 04:00:15.487] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[05Dec2026 04:00:15.489] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[05Dec2026 04:00:15.490] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[05Dec2026 04:00:16.078] [Render thread/INFO] [mezz.jei.library.startup.JeiStarter/]: Stopping JEI
+[05Dec2026 04:00:16.078] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Sending Runtime Unavailable...
+[05Dec2026 04:00:16.079] [Render thread/INFO] [mezz.jei.forge.plugins.forge.ForgeGuiPlugin/]: Stopping JEI GUI
+[05Dec2026 04:00:16.081] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Sending Runtime Unavailable took 2.546 milliseconds
+[05Dec2026 04:00:16.124] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Morplin lost connection: Disconnected
+[05Dec2026 04:00:16.124] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Morplin left the game
+[05Dec2026 04:00:16.140] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Stopping singleplayer server as player logged out
+[05Dec2026 04:00:16.182] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[05Dec2026 04:00:16.182] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[05Dec2026 04:00:16.182] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[05Dec2026 04:00:16.211] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[05Dec2026 04:00:16.225] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[05Dec2026 04:00:16.226] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[05Dec2026 04:00:16.242] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (New World (5)): All chunks are saved
+[05Dec2026 04:00:16.243] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[05Dec2026 04:00:16.243] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[05Dec2026 04:00:16.243] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
+[05Dec2026 04:00:16.280] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
+[05Dec2026 04:00:16.838] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Stopping!
